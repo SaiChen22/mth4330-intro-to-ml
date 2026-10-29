@@ -7,8 +7,8 @@ be reported in the Introduction of the preliminary report.
 | # | Question | Decision | Date |
 |---|---|---|---|
 | **Team** | | | |
-| 1 | Who owns which part (MLP code, data/baselines, math/writing, experiments)? | | |
-| 2 | Internal schedule between now and the final report | | |
+| 1 | Who owns which part (MLP code, data/baselines, math/writing, experiments)? | Sai Kaung San = A: NumPy MLP engine, correctness tests, report §3, experiments E2, E4. Leo Chen = B: repository, datasets, baselines, tuning and evaluation script, report §4, E1, E6. Priyanshu Rana = C: Overleaf, derivations, introduction, schedule, report §1, 2, 5, E3, E5, final editing. See the division-of-work table in the report. | 2026-10-28 |
+| 2 | Internal schedule between now and the final report | Target dates only, not strict: Nov 4 PyTorch agreement test; Nov 11 E2–E4 pilots; Nov 18 E2–E5 done; Nov 25 E6, figures, tables; Dec 2 slides; exam day final report. See the schedule table in the report. | 2026-10-28 |
 | **Data and protocol** | | | |
 | 3 | Fashion-MNIST: how is the validation set taken from the official training set (size, stratified or not)? | Stratified 10% of the official 60k training set is validation (54k train / 6k validation). The official 10k set is the test set. | 2026-10-18 |
 | 4 | Adult: use UCI's two files (`adult.data`, `adult.test`) pooled, or keep their split? How are missing values (`?`) handled? Keep all 14 features? | Pool both files (48,842 records); see [Adult](#4-adult) below. `?` becomes its own `Unknown` category. Keep all 14 features. | 2026-10-18 |
