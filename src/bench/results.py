@@ -41,3 +41,12 @@ def load_all():
     """All results/*.json, sorted by dataset then method."""
     results = [json.loads(p.read_text()) for p in RESULTS_DIR.glob("*.json")]
     return sorted(results, key=lambda r: (r["dataset"], r["method"]))
+
+
+def save_measurements(experiment, measurements):
+    """Write study settings and per-seed data outside the benchmark summary glob."""
+    encoded = json.dumps(measurements, indent=2, allow_nan=False)
+    output_dir = RESULTS_DIR / experiment
+    output_dir.mkdir(parents=True, exist_ok=True)
+    (output_dir / "measurements.json").write_text(encoded + "\n", encoding="utf-8")
+    return output_dir

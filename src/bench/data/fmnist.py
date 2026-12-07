@@ -26,8 +26,15 @@ def _images(filename):
     return _read(filename, 16).reshape(-1, 784).astype(np.float32) / 255
 
 
-def load_fmnist(split_seed=4330):
+def load_fmnist_train_val(split_seed=4330):
+    """Return the fixed train and validation splits from the official training files."""
     X, y = _images("train-images-idx3-ubyte.gz"), _read("train-labels-idx1-ubyte.gz", 8).astype(np.int64)
-    X_test, y_test = _images("t10k-images-idx3-ubyte.gz"), _read("t10k-labels-idx1-ubyte.gz", 8).astype(np.int64)
     train, val = stratified_holdout(y, 0.10, split_seed)
-    return X[train], y[train], X[val], y[val], X_test, y_test
+    return X[train], y[train], X[val], y[val]
+
+
+def load_fmnist(split_seed=4330):
+    train_val = load_fmnist_train_val(split_seed)
+    X_test = _images("t10k-images-idx3-ubyte.gz")
+    y_test = _read("t10k-labels-idx1-ubyte.gz", 8).astype(np.int64)
+    return (*train_val, X_test, y_test)

@@ -4,7 +4,7 @@ MTH 4330 (Fall 2026) final project — **Leo Chen, Sai Kaung San, Priyanshu Rana
 
 > **Status: in progress.** Done: the NumPy MLP (layers, losses, optimisers, initialisation, training),
 > the three dataset loaders, metrics, runner, results files, the ridge baseline and the unit tests.
-> Not done yet: the other baselines, tuning, the PyTorch agreement check, and the full experiments.
+> Not done yet: the other baselines, tuning, and the full experiments.
 > Team decisions, and the items still open, are in [`docs/open-questions.md`](docs/open-questions.md).
 
 ## Project
@@ -47,8 +47,8 @@ The loaders in `src/bench/data/` read them from `data/` and do all preprocessing
 ## Baselines
 
 All from scikit-learn: softmax/logistic regression (classification) and ridge regression (regression),
-i.e. the no-hidden-layer MLP; random forest; histogram gradient boosting; RBF-kernel SVM/SVR
-(subsampled training set on Fashion-MNIST if needed).
+i.e. the no-hidden-layer MLP; random forest; histogram gradient boosting. The RBF-kernel SVM/SVR
+of the approval was dropped (`docs/open-questions.md` #20).
 
 PyTorch and scikit-learn's `MLPClassifier`/`MLPRegressor` are used **only** as correctness references,
 kept in a separate directory (`src/reference/`).
@@ -72,6 +72,18 @@ kept in a separate directory (`src/reference/`).
 
 Finite-difference gradient checking; agreement with PyTorch autograd on identical weights;
 XOR; overfitting a tiny training sample.
+
+The [Gradient Comparison Table](results/torch_gradient_comparison.md) reports per-layer weight
+and bias gradient errors for a two-hidden-layer ReLU MLP on classification and regression batches.
+To reproduce it after setup (including `requirements-reference.txt`), run:
+
+```bash
+python -m reference.torch_agreement
+python -m pytest -q tests/test_torch_agreement.py
+```
+
+The test also checks tanh and sigmoid. Each activation and task is checked with L2 coefficients
+of 0 and 0.1.
 
 ## Implementation rules
 
