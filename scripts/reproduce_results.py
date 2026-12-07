@@ -6,6 +6,7 @@ Run (after scripts/download_data.py):
     python scripts/reproduce_results.py                      # all datasets, all methods
     python scripts/reproduce_results.py adult --methods rf mlp
     python scripts/reproduce_results.py e2                   # He vs. Xavier initialization study
+    python scripts/reproduce_results.py e3 e4 e5             # depth, optimizers and hyperparameter sensitivity
 
 Protocol (docs/open-questions.md #6, #8, #9): for every dataset and method, each configuration of
 the grid below is fit with seed 0 and scored on the validation set (accuracy for Fashion-MNIST,
@@ -65,7 +66,7 @@ def methods(dataset, task):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("datasets", nargs="*", default=list(DATASETS), choices=[*DATASETS, "e2"])
+    parser.add_argument("datasets", nargs="*", default=list(DATASETS), choices=[*DATASETS, "e2", "e3", "e4", "e5"])
     parser.add_argument("--methods", nargs="*", help="subset of: ridge logistic rf hgb mlp")
     args = parser.parse_args()
 
@@ -74,6 +75,16 @@ def main():
             from bench.initialization_study import main as run_initialization_study
 
             run_initialization_study()
+            continue
+        if dataset == "e3":
+            from bench.depth_study import main as run_depth_study
+
+            run_depth_study()
+            continue
+        if dataset in ("e4", "e5"):
+            from bench.fashion_studies import run_study
+
+            run_study(dataset)
             continue
         load, task, select, metrics_fn, needs_proba, n_classes = DATASETS[dataset]
         data = load()

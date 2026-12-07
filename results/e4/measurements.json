@@ -1,0 +1,1695 @@
+{
+  "settings": {
+    "dataset": "Fashion-MNIST",
+    "split_seed": 4330,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "batch_seed_salt": 4330,
+    "numpy_version": "2.4.6",
+    "training_examples": 54000,
+    "validation_examples": 6000,
+    "input_preprocessing": "flatten pixels and divide by 255",
+    "source_sha256": {
+      "train-images-idx3-ubyte.gz": "3aede38d61863908ad78613f6a32ed271626dd12800ba2636569512369268a84",
+      "train-labels-idx1-ubyte.gz": "a04f17134ac03560a47e3764e11b92fc97de4d1bfaf8ba1a3aa29af54cc90845"
+    },
+    "hidden_layers": 2,
+    "activation": "relu",
+    "initialization": "he normal, zero biases",
+    "dtype": "float32",
+    "batch_size": 128,
+    "update_budget": 600,
+    "checkpoints": [
+      0,
+      100,
+      200,
+      300,
+      400,
+      500,
+      600
+    ],
+    "momentum": 0.9,
+    "adam_betas": [
+      0.9,
+      0.999
+    ],
+    "adam_epsilon": 1e-08,
+    "dropout": 0.0,
+    "weight_decay": 0.0,
+    "early_stopping": false
+  },
+  "runs": [
+    {
+      "width": 64,
+      "optimizer": "sgd",
+      "learning_rate": 0.001,
+      "per_seed": [
+        {
+          "seed": 0,
+          "validation_metrics": [
+            {
+              "cross_entropy": 2.3885045051574707,
+              "accuracy": 0.10233333333333333
+            },
+            {
+              "cross_entropy": 2.157102584838867,
+              "accuracy": 0.214
+            },
+            {
+              "cross_entropy": 2.016542911529541,
+              "accuracy": 0.32966666666666666
+            },
+            {
+              "cross_entropy": 1.9005584716796875,
+              "accuracy": 0.41333333333333333
+            },
+            {
+              "cross_entropy": 1.7970762252807617,
+              "accuracy": 0.4598333333333333
+            },
+            {
+              "cross_entropy": 1.6992545127868652,
+              "accuracy": 0.5066666666666667
+            },
+            {
+              "cross_entropy": 1.607602596282959,
+              "accuracy": 0.5543333333333333
+            }
+          ]
+        },
+        {
+          "seed": 1,
+          "validation_metrics": [
+            {
+              "cross_entropy": 2.375819444656372,
+              "accuracy": 0.10233333333333333
+            },
+            {
+              "cross_entropy": 2.1312060356140137,
+              "accuracy": 0.17416666666666666
+            },
+            {
+              "cross_entropy": 2.0209765434265137,
+              "accuracy": 0.2818333333333333
+            },
+            {
+              "cross_entropy": 1.9123823642730713,
+              "accuracy": 0.3895
+            },
+            {
+              "cross_entropy": 1.8032366037368774,
+              "accuracy": 0.4646666666666667
+            },
+            {
+              "cross_entropy": 1.6954447031021118,
+              "accuracy": 0.5138333333333334
+            },
+            {
+              "cross_entropy": 1.5952597856521606,
+              "accuracy": 0.561
+            }
+          ]
+        },
+        {
+          "seed": 2,
+          "validation_metrics": [
+            {
+              "cross_entropy": 2.4609217643737793,
+              "accuracy": 0.079
+            },
+            {
+              "cross_entropy": 2.22172212600708,
+              "accuracy": 0.1345
+            },
+            {
+              "cross_entropy": 2.0717623233795166,
+              "accuracy": 0.3293333333333333
+            },
+            {
+              "cross_entropy": 1.9331920146942139,
+              "accuracy": 0.461
+            },
+            {
+              "cross_entropy": 1.8029378652572632,
+              "accuracy": 0.5061666666666667
+            },
+            {
+              "cross_entropy": 1.6813424825668335,
+              "accuracy": 0.537
+            },
+            {
+              "cross_entropy": 1.5664739608764648,
+              "accuracy": 0.5635
+            }
+          ]
+        },
+        {
+          "seed": 3,
+          "validation_metrics": [
+            {
+              "cross_entropy": 2.5995264053344727,
+              "accuracy": 0.08683333333333333
+            },
+            {
+              "cross_entropy": 2.194885492324829,
+              "accuracy": 0.256
+            },
+            {
+              "cross_entropy": 2.00828218460083,
+              "accuracy": 0.36683333333333334
+            },
+            {
+              "cross_entropy": 1.8475100994110107,
+              "accuracy": 0.428
+            },
+            {
+              "cross_entropy": 1.7024388313293457,
+              "accuracy": 0.4671666666666667
+            },
+            {
+              "cross_entropy": 1.577378273010254,
+              "accuracy": 0.5121666666666667
+            },
+            {
+              "cross_entropy": 1.470659613609314,
+              "accuracy": 0.5606666666666666
+            }
+          ]
+        },
+        {
+          "seed": 4,
+          "validation_metrics": [
+            {
+              "cross_entropy": 2.5856807231903076,
+              "accuracy": 0.11116666666666666
+            },
+            {
+              "cross_entropy": 2.2360706329345703,
+              "accuracy": 0.17283333333333334
+            },
+            {
+              "cross_entropy": 2.089378833770752,
+              "accuracy": 0.3005
+            },
+            {
+              "cross_entropy": 1.9661486148834229,
+              "accuracy": 0.41183333333333333
+            },
+            {
+              "cross_entropy": 1.846553087234497,
+              "accuracy": 0.5013333333333333
+            },
+            {
+              "cross_entropy": 1.734400749206543,
+              "accuracy": 0.5535
+            },
+            {
+              "cross_entropy": 1.6298985481262207,
+              "accuracy": 0.593
+            }
+          ]
+        }
+      ],
+      "n_parameters": 55050,
+      "final_mean_sd": {
+        "cross_entropy": [
+          1.5739789009094238,
+          0.06213218800259233
+        ],
+        "accuracy": [
+          0.5665,
+          0.015195028426721957
+        ]
+      }
+    },
+    {
+      "width": 64,
+      "optimizer": "sgd",
+      "learning_rate": 0.01,
+      "per_seed": [
+        {
+          "seed": 0,
+          "validation_metrics": [
+            {
+              "cross_entropy": 2.3885045051574707,
+              "accuracy": 0.10233333333333333
+            },
+            {
+              "cross_entropy": 1.3117800951004028,
+              "accuracy": 0.6426666666666667
+            },
+            {
+              "cross_entropy": 0.9386992454528809,
+              "accuracy": 0.6881666666666667
+            },
+            {
+              "cross_entropy": 0.8097566962242126,
+              "accuracy": 0.7218333333333333
+            },
+            {
+              "cross_entropy": 0.7413305640220642,
+              "accuracy": 0.745
+            },
+            {
+              "cross_entropy": 0.6949973702430725,
+              "accuracy": 0.7643333333333333
+            },
+            {
+              "cross_entropy": 0.662613034248352,
+              "accuracy": 0.7755
+            }
+          ]
+        },
+        {
+          "seed": 1,
+          "validation_metrics": [
+            {
+              "cross_entropy": 2.375819444656372,
+              "accuracy": 0.10233333333333333
+            },
+            {
+              "cross_entropy": 1.2919869422912598,
+              "accuracy": 0.6498333333333334
+            },
+            {
+              "cross_entropy": 0.9321854114532471,
+              "accuracy": 0.7103333333333334
+            },
+            {
+              "cross_entropy": 0.7972231507301331,
+              "accuracy": 0.746
+            },
+            {
+              "cross_entropy": 0.7315418124198914,
+              "accuracy": 0.7545
+            },
+            {
+              "cross_entropy": 0.6807409524917603,
+              "accuracy": 0.7745
+            },
+            {
+              "cross_entropy": 0.6482470035552979,
+              "accuracy": 0.7856666666666666
+            }
+          ]
+        },
+        {
+          "seed": 2,
+          "validation_metrics": [
+            {
+              "cross_entropy": 2.4609217643737793,
+              "accuracy": 0.079
+            },
+            {
+              "cross_entropy": 1.241137146949768,
+              "accuracy": 0.6418333333333334
+            },
+            {
+              "cross_entropy": 0.9261661767959595,
+              "accuracy": 0.682
+            },
+            {
+              "cross_entropy": 0.8080009818077087,
+              "accuracy": 0.7226666666666667
+            },
+            {
+              "cross_entropy": 0.7457528710365295,
+              "accuracy": 0.7381666666666666
+            },
+            {
+              "cross_entropy": 0.7009449005126953,
+              "accuracy": 0.7651666666666667
+            },
+            {
+              "cross_entropy": 0.6664558053016663,
+              "accuracy": 0.7753333333333333
+            }
+          ]
+        },
+        {
+          "seed": 3,
+          "validation_metrics": [
+            {
+              "cross_entropy": 2.5995264053344727,
+              "accuracy": 0.08683333333333333
+            },
+            {
+              "cross_entropy": 1.1873533725738525,
+              "accuracy": 0.6335
+            },
+            {
+              "cross_entropy": 0.8916570544242859,
+              "accuracy": 0.697
+            },
+            {
+              "cross_entropy": 0.7846220135688782,
+              "accuracy": 0.7331666666666666
+            },
+            {
+              "cross_entropy": 0.7274166941642761,
+              "accuracy": 0.7555
+            },
+            {
+              "cross_entropy": 0.6790183782577515,
+              "accuracy": 0.7698333333333334
+            },
+            {
+              "cross_entropy": 0.6456018090248108,
+              "accuracy": 0.7831666666666667
+            }
+          ]
+        },
+        {
+          "seed": 4,
+          "validation_metrics": [
+            {
+              "cross_entropy": 2.5856807231903076,
+              "accuracy": 0.11116666666666666
+            },
+            {
+              "cross_entropy": 1.3134725093841553,
+              "accuracy": 0.6455
+            },
+            {
+              "cross_entropy": 0.9552546143531799,
+              "accuracy": 0.6873333333333334
+            },
+            {
+              "cross_entropy": 0.8267073631286621,
+              "accuracy": 0.714
+            },
+            {
+              "cross_entropy": 0.759872317314148,
+              "accuracy": 0.7365
+            },
+            {
+              "cross_entropy": 0.7121960520744324,
+              "accuracy": 0.7516666666666667
+            },
+            {
+              "cross_entropy": 0.6678982377052307,
+              "accuracy": 0.7788333333333334
+            }
+          ]
+        }
+      ],
+      "n_parameters": 55050,
+      "final_mean_sd": {
+        "cross_entropy": [
+          0.6581631779670716,
+          0.010481636105689262
+        ],
+        "accuracy": [
+          0.7797000000000001,
+          0.0046118807925232
+        ]
+      }
+    },
+    {
+      "width": 64,
+      "optimizer": "sgd",
+      "learning_rate": 0.05,
+      "per_seed": [
+        {
+          "seed": 0,
+          "validation_metrics": [
+            {
+              "cross_entropy": 2.3885045051574707,
+              "accuracy": 0.10233333333333333
+            },
+            {
+              "cross_entropy": 0.7365110516548157,
+              "accuracy": 0.7413333333333333
+            },
+            {
+              "cross_entropy": 0.6212270259857178,
+              "accuracy": 0.7825
+            },
+            {
+              "cross_entropy": 0.5848596096038818,
+              "accuracy": 0.7963333333333333
+            },
+            {
+              "cross_entropy": 0.597847580909729,
+              "accuracy": 0.7838333333333334
+            },
+            {
+              "cross_entropy": 0.5070509314537048,
+              "accuracy": 0.8215
+            },
+            {
+              "cross_entropy": 0.49635905027389526,
+              "accuracy": 0.8263333333333334
+            }
+          ]
+        },
+        {
+          "seed": 1,
+          "validation_metrics": [
+            {
+              "cross_entropy": 2.375819444656372,
+              "accuracy": 0.10233333333333333
+            },
+            {
+              "cross_entropy": 0.7376793622970581,
+              "accuracy": 0.7358333333333333
+            },
+            {
+              "cross_entropy": 0.6303114295005798,
+              "accuracy": 0.781
+            },
+            {
+              "cross_entropy": 0.5521140098571777,
+              "accuracy": 0.8106666666666666
+            },
+            {
+              "cross_entropy": 0.548058807849884,
+              "accuracy": 0.8031666666666667
+            },
+            {
+              "cross_entropy": 0.5106280446052551,
+              "accuracy": 0.8218333333333333
+            },
+            {
+              "cross_entropy": 0.48180097341537476,
+              "accuracy": 0.8353333333333334
+            }
+          ]
+        },
+        {
+          "seed": 2,
+          "validation_metrics": [
+            {
+              "cross_entropy": 2.4609217643737793,
+              "accuracy": 0.079
+            },
+            {
+              "cross_entropy": 0.7523723840713501,
+              "accuracy": 0.7306666666666667
+            },
+            {
+              "cross_entropy": 0.7108319401741028,
+              "accuracy": 0.7453333333333333
+            },
+            {
+              "cross_entropy": 0.5987255573272705,
+              "accuracy": 0.7905
+            },
+            {
+              "cross_entropy": 0.543635368347168,
+              "accuracy": 0.8073333333333333
+            },
+            {
+              "cross_entropy": 0.4917038679122925,
+              "accuracy": 0.8323333333333334
+            },
+            {
+              "cross_entropy": 0.48302507400512695,
+              "accuracy": 0.8318333333333333
+            }
+          ]
+        },
+        {
+          "seed": 3,
+          "validation_metrics": [
+            {
+              "cross_entropy": 2.5995264053344727,
+              "accuracy": 0.08683333333333333
+            },
+            {
+              "cross_entropy": 0.7762942910194397,
+              "accuracy": 0.714
+            },
+            {
+              "cross_entropy": 0.6003804802894592,
+              "accuracy": 0.7963333333333333
+            },
+            {
+              "cross_entropy": 0.5501562356948853,
+              "accuracy": 0.8098333333333333
+            },
+            {
+              "cross_entropy": 0.5379161238670349,
+              "accuracy": 0.812
+            },
+            {
+              "cross_entropy": 0.5015187859535217,
+              "accuracy": 0.8283333333333334
+            },
+            {
+              "cross_entropy": 0.4852777421474457,
+              "accuracy": 0.836
+            }
+          ]
+        },
+        {
+          "seed": 4,
+          "validation_metrics": [
+            {
+              "cross_entropy": 2.5856807231903076,
+              "accuracy": 0.11116666666666666
+            },
+            {
+              "cross_entropy": 0.736053466796875,
+              "accuracy": 0.743
+            },
+            {
+              "cross_entropy": 0.659023106098175,
+              "accuracy": 0.7695
+            },
+            {
+              "cross_entropy": 0.5881900787353516,
+              "accuracy": 0.7826666666666666
+            },
+            {
+              "cross_entropy": 0.580875813961029,
+              "accuracy": 0.7948333333333333
+            },
+            {
+              "cross_entropy": 0.5894226431846619,
+              "accuracy": 0.7753333333333333
+            },
+            {
+              "cross_entropy": 0.4954005479812622,
+              "accuracy": 0.829
+            }
+          ]
+        }
+      ],
+      "n_parameters": 55050,
+      "final_mean_sd": {
+        "cross_entropy": [
+          0.488372677564621,
+          0.006973806280213146
+        ],
+        "accuracy": [
+          0.8317,
+          0.004117037770047777
+        ]
+      }
+    },
+    {
+      "width": 64,
+      "optimizer": "momentum",
+      "learning_rate": 0.001,
+      "per_seed": [
+        {
+          "seed": 0,
+          "validation_metrics": [
+            {
+              "cross_entropy": 2.3885045051574707,
+              "accuracy": 0.10233333333333333
+            },
+            {
+              "cross_entropy": 1.3919085264205933,
+              "accuracy": 0.6266666666666667
+            },
+            {
+              "cross_entropy": 0.9636999368667603,
+              "accuracy": 0.6845
+            },
+            {
+              "cross_entropy": 0.8253278136253357,
+              "accuracy": 0.7178333333333333
+            },
+            {
+              "cross_entropy": 0.7520990967750549,
+              "accuracy": 0.7426666666666667
+            },
+            {
+              "cross_entropy": 0.7040625214576721,
+              "accuracy": 0.7593333333333333
+            },
+            {
+              "cross_entropy": 0.6680679321289062,
+              "accuracy": 0.7758333333333334
+            }
+          ]
+        },
+        {
+          "seed": 1,
+          "validation_metrics": [
+            {
+              "cross_entropy": 2.375819444656372,
+              "accuracy": 0.10233333333333333
+            },
+            {
+              "cross_entropy": 1.3970608711242676,
+              "accuracy": 0.6358333333333334
+            },
+            {
+              "cross_entropy": 0.9604753255844116,
+              "accuracy": 0.707
+            },
+            {
+              "cross_entropy": 0.8130462765693665,
+              "accuracy": 0.7318333333333333
+            },
+            {
+              "cross_entropy": 0.7362954020500183,
+              "accuracy": 0.7583333333333333
+            },
+            {
+              "cross_entropy": 0.6870339512825012,
+              "accuracy": 0.7725
+            },
+            {
+              "cross_entropy": 0.6540433168411255,
+              "accuracy": 0.7833333333333333
+            }
+          ]
+        },
+        {
+          "seed": 2,
+          "validation_metrics": [
+            {
+              "cross_entropy": 2.4609217643737793,
+              "accuracy": 0.079
+            },
+            {
+              "cross_entropy": 1.347386121749878,
+              "accuracy": 0.6191666666666666
+            },
+            {
+              "cross_entropy": 0.9484772086143494,
+              "accuracy": 0.6758333333333333
+            },
+            {
+              "cross_entropy": 0.8198513984680176,
+              "accuracy": 0.7155
+            },
+            {
+              "cross_entropy": 0.7506194710731506,
+              "accuracy": 0.7411666666666666
+            },
+            {
+              "cross_entropy": 0.7077144384384155,
+              "accuracy": 0.7613333333333333
+            },
+            {
+              "cross_entropy": 0.6709694266319275,
+              "accuracy": 0.776
+            }
+          ]
+        },
+        {
+          "seed": 3,
+          "validation_metrics": [
+            {
+              "cross_entropy": 2.5995264053344727,
+              "accuracy": 0.08683333333333333
+            },
+            {
+              "cross_entropy": 1.264794945716858,
+              "accuracy": 0.615
+            },
+            {
+              "cross_entropy": 0.9217952489852905,
+              "accuracy": 0.6831666666666667
+            },
+            {
+              "cross_entropy": 0.7986850738525391,
+              "accuracy": 0.724
+            },
+            {
+              "cross_entropy": 0.7326639294624329,
+              "accuracy": 0.7526666666666667
+            },
+            {
+              "cross_entropy": 0.6921936869621277,
+              "accuracy": 0.7673333333333333
+            },
+            {
+              "cross_entropy": 0.6567578315734863,
+              "accuracy": 0.7748333333333334
+            }
+          ]
+        },
+        {
+          "seed": 4,
+          "validation_metrics": [
+            {
+              "cross_entropy": 2.5856807231903076,
+              "accuracy": 0.11116666666666666
+            },
+            {
+              "cross_entropy": 1.4166713953018188,
+              "accuracy": 0.6331666666666667
+            },
+            {
+              "cross_entropy": 0.9862194061279297,
+              "accuracy": 0.6801666666666667
+            },
+            {
+              "cross_entropy": 0.837027370929718,
+              "accuracy": 0.7141666666666666
+            },
+            {
+              "cross_entropy": 0.7583169937133789,
+              "accuracy": 0.7473333333333333
+            },
+            {
+              "cross_entropy": 0.7140380144119263,
+              "accuracy": 0.7588333333333334
+            },
+            {
+              "cross_entropy": 0.6730107069015503,
+              "accuracy": 0.7788333333333334
+            }
+          ]
+        }
+      ],
+      "n_parameters": 55050,
+      "final_mean_sd": {
+        "cross_entropy": [
+          0.6645698428153992,
+          0.008606316824312107
+        ],
+        "accuracy": [
+          0.7777666666666667,
+          0.0034492350198590564
+        ]
+      }
+    },
+    {
+      "width": 64,
+      "optimizer": "momentum",
+      "learning_rate": 0.01,
+      "per_seed": [
+        {
+          "seed": 0,
+          "validation_metrics": [
+            {
+              "cross_entropy": 2.3885045051574707,
+              "accuracy": 0.10233333333333333
+            },
+            {
+              "cross_entropy": 0.6472163796424866,
+              "accuracy": 0.7723333333333333
+            },
+            {
+              "cross_entropy": 0.5740603804588318,
+              "accuracy": 0.8055
+            },
+            {
+              "cross_entropy": 0.522732138633728,
+              "accuracy": 0.8183333333333334
+            },
+            {
+              "cross_entropy": 0.5066677331924438,
+              "accuracy": 0.824
+            },
+            {
+              "cross_entropy": 0.4611063599586487,
+              "accuracy": 0.8356666666666667
+            },
+            {
+              "cross_entropy": 0.47099629044532776,
+              "accuracy": 0.8318333333333333
+            }
+          ]
+        },
+        {
+          "seed": 1,
+          "validation_metrics": [
+            {
+              "cross_entropy": 2.375819444656372,
+              "accuracy": 0.10233333333333333
+            },
+            {
+              "cross_entropy": 0.6653872728347778,
+              "accuracy": 0.7656666666666667
+            },
+            {
+              "cross_entropy": 0.526479184627533,
+              "accuracy": 0.817
+            },
+            {
+              "cross_entropy": 0.5734738111495972,
+              "accuracy": 0.7838333333333334
+            },
+            {
+              "cross_entropy": 0.4824214577674866,
+              "accuracy": 0.8253333333333334
+            },
+            {
+              "cross_entropy": 0.45450472831726074,
+              "accuracy": 0.839
+            },
+            {
+              "cross_entropy": 0.450026273727417,
+              "accuracy": 0.8395
+            }
+          ]
+        },
+        {
+          "seed": 2,
+          "validation_metrics": [
+            {
+              "cross_entropy": 2.4609217643737793,
+              "accuracy": 0.079
+            },
+            {
+              "cross_entropy": 0.7092885971069336,
+              "accuracy": 0.7428333333333333
+            },
+            {
+              "cross_entropy": 0.5478723049163818,
+              "accuracy": 0.807
+            },
+            {
+              "cross_entropy": 0.49711766839027405,
+              "accuracy": 0.8273333333333334
+            },
+            {
+              "cross_entropy": 0.5275949835777283,
+              "accuracy": 0.8021666666666667
+            },
+            {
+              "cross_entropy": 0.476200670003891,
+              "accuracy": 0.826
+            },
+            {
+              "cross_entropy": 0.46035653352737427,
+              "accuracy": 0.8381666666666666
+            }
+          ]
+        },
+        {
+          "seed": 3,
+          "validation_metrics": [
+            {
+              "cross_entropy": 2.5995264053344727,
+              "accuracy": 0.08683333333333333
+            },
+            {
+              "cross_entropy": 0.6330065727233887,
+              "accuracy": 0.7793333333333333
+            },
+            {
+              "cross_entropy": 0.5367132425308228,
+              "accuracy": 0.8108333333333333
+            },
+            {
+              "cross_entropy": 0.5280728936195374,
+              "accuracy": 0.8101666666666667
+            },
+            {
+              "cross_entropy": 0.523000180721283,
+              "accuracy": 0.8175
+            },
+            {
+              "cross_entropy": 0.5402863621711731,
+              "accuracy": 0.8173333333333334
+            },
+            {
+              "cross_entropy": 0.440114825963974,
+              "accuracy": 0.8493333333333334
+            }
+          ]
+        },
+        {
+          "seed": 4,
+          "validation_metrics": [
+            {
+              "cross_entropy": 2.5856807231903076,
+              "accuracy": 0.11116666666666666
+            },
+            {
+              "cross_entropy": 0.6573591232299805,
+              "accuracy": 0.7835
+            },
+            {
+              "cross_entropy": 0.5890530347824097,
+              "accuracy": 0.79
+            },
+            {
+              "cross_entropy": 0.5706295967102051,
+              "accuracy": 0.7913333333333333
+            },
+            {
+              "cross_entropy": 0.4872018098831177,
+              "accuracy": 0.8283333333333334
+            },
+            {
+              "cross_entropy": 0.5808563828468323,
+              "accuracy": 0.8103333333333333
+            },
+            {
+              "cross_entropy": 0.49784350395202637,
+              "accuracy": 0.8258333333333333
+            }
+          ]
+        }
+      ],
+      "n_parameters": 55050,
+      "final_mean_sd": {
+        "cross_entropy": [
+          0.4638674855232239,
+          0.022210833234724153
+        ],
+        "accuracy": [
+          0.8369333333333333,
+          0.008818856060863151
+        ]
+      }
+    },
+    {
+      "width": 64,
+      "optimizer": "momentum",
+      "learning_rate": 0.05,
+      "per_seed": [
+        {
+          "seed": 0,
+          "validation_metrics": [
+            {
+              "cross_entropy": 2.3885045051574707,
+              "accuracy": 0.10233333333333333
+            },
+            {
+              "cross_entropy": 0.5604873299598694,
+              "accuracy": 0.802
+            },
+            {
+              "cross_entropy": 0.4988744258880615,
+              "accuracy": 0.8238333333333333
+            },
+            {
+              "cross_entropy": 0.46306291222572327,
+              "accuracy": 0.8366666666666667
+            },
+            {
+              "cross_entropy": 0.4348546266555786,
+              "accuracy": 0.8485
+            },
+            {
+              "cross_entropy": 0.4166429936885834,
+              "accuracy": 0.8521666666666666
+            },
+            {
+              "cross_entropy": 0.41189396381378174,
+              "accuracy": 0.8496666666666667
+            }
+          ]
+        },
+        {
+          "seed": 1,
+          "validation_metrics": [
+            {
+              "cross_entropy": 2.375819444656372,
+              "accuracy": 0.10233333333333333
+            },
+            {
+              "cross_entropy": 0.5629639625549316,
+              "accuracy": 0.7946666666666666
+            },
+            {
+              "cross_entropy": 0.4725443422794342,
+              "accuracy": 0.8288333333333333
+            },
+            {
+              "cross_entropy": 0.496771901845932,
+              "accuracy": 0.8071666666666667
+            },
+            {
+              "cross_entropy": 0.42836955189704895,
+              "accuracy": 0.8373333333333334
+            },
+            {
+              "cross_entropy": 0.4204784333705902,
+              "accuracy": 0.8438333333333333
+            },
+            {
+              "cross_entropy": 0.39629891514778137,
+              "accuracy": 0.8511666666666666
+            }
+          ]
+        },
+        {
+          "seed": 2,
+          "validation_metrics": [
+            {
+              "cross_entropy": 2.4609217643737793,
+              "accuracy": 0.079
+            },
+            {
+              "cross_entropy": 0.6414980292320251,
+              "accuracy": 0.7643333333333333
+            },
+            {
+              "cross_entropy": 0.4779426157474518,
+              "accuracy": 0.8298333333333333
+            },
+            {
+              "cross_entropy": 0.44939565658569336,
+              "accuracy": 0.8401666666666666
+            },
+            {
+              "cross_entropy": 0.5074352025985718,
+              "accuracy": 0.8031666666666667
+            },
+            {
+              "cross_entropy": 0.4143866300582886,
+              "accuracy": 0.844
+            },
+            {
+              "cross_entropy": 0.4027484655380249,
+              "accuracy": 0.8591666666666666
+            }
+          ]
+        },
+        {
+          "seed": 3,
+          "validation_metrics": [
+            {
+              "cross_entropy": 2.5995264053344727,
+              "accuracy": 0.08683333333333333
+            },
+            {
+              "cross_entropy": 0.5426948666572571,
+              "accuracy": 0.8101666666666667
+            },
+            {
+              "cross_entropy": 0.4685021936893463,
+              "accuracy": 0.8276666666666667
+            },
+            {
+              "cross_entropy": 0.49128368496894836,
+              "accuracy": 0.8241666666666667
+            },
+            {
+              "cross_entropy": 0.4482743740081787,
+              "accuracy": 0.8385
+            },
+            {
+              "cross_entropy": 0.42647281289100647,
+              "accuracy": 0.8501666666666666
+            },
+            {
+              "cross_entropy": 0.4133855700492859,
+              "accuracy": 0.8518333333333333
+            }
+          ]
+        },
+        {
+          "seed": 4,
+          "validation_metrics": [
+            {
+              "cross_entropy": 2.5856807231903076,
+              "accuracy": 0.11116666666666666
+            },
+            {
+              "cross_entropy": 0.5522826910018921,
+              "accuracy": 0.803
+            },
+            {
+              "cross_entropy": 0.47589626908302307,
+              "accuracy": 0.8265
+            },
+            {
+              "cross_entropy": 0.5242342948913574,
+              "accuracy": 0.7995
+            },
+            {
+              "cross_entropy": 0.46957653760910034,
+              "accuracy": 0.8306666666666667
+            },
+            {
+              "cross_entropy": 0.5537967085838318,
+              "accuracy": 0.823
+            },
+            {
+              "cross_entropy": 0.45716747641563416,
+              "accuracy": 0.8253333333333334
+            }
+          ]
+        }
+      ],
+      "n_parameters": 55050,
+      "final_mean_sd": {
+        "cross_entropy": [
+          0.4162988781929016,
+          0.023883808116806828
+        ],
+        "accuracy": [
+          0.8474333333333333,
+          0.012887655592335873
+        ]
+      }
+    },
+    {
+      "width": 64,
+      "optimizer": "adam",
+      "learning_rate": 0.001,
+      "per_seed": [
+        {
+          "seed": 0,
+          "validation_metrics": [
+            {
+              "cross_entropy": 2.3885045051574707,
+              "accuracy": 0.10233333333333333
+            },
+            {
+              "cross_entropy": 0.5761328339576721,
+              "accuracy": 0.7985
+            },
+            {
+              "cross_entropy": 0.5243554711341858,
+              "accuracy": 0.8175
+            },
+            {
+              "cross_entropy": 0.4710492789745331,
+              "accuracy": 0.8341666666666666
+            },
+            {
+              "cross_entropy": 0.45172974467277527,
+              "accuracy": 0.8435
+            },
+            {
+              "cross_entropy": 0.4117429554462433,
+              "accuracy": 0.8581666666666666
+            },
+            {
+              "cross_entropy": 0.41296154260635376,
+              "accuracy": 0.853
+            }
+          ]
+        },
+        {
+          "seed": 1,
+          "validation_metrics": [
+            {
+              "cross_entropy": 2.375819444656372,
+              "accuracy": 0.10233333333333333
+            },
+            {
+              "cross_entropy": 0.5865814089775085,
+              "accuracy": 0.7931666666666667
+            },
+            {
+              "cross_entropy": 0.5211012363433838,
+              "accuracy": 0.8123333333333334
+            },
+            {
+              "cross_entropy": 0.4662298858165741,
+              "accuracy": 0.8331666666666667
+            },
+            {
+              "cross_entropy": 0.4733155369758606,
+              "accuracy": 0.8261666666666667
+            },
+            {
+              "cross_entropy": 0.42893534898757935,
+              "accuracy": 0.8448333333333333
+            },
+            {
+              "cross_entropy": 0.4342970848083496,
+              "accuracy": 0.8411666666666666
+            }
+          ]
+        },
+        {
+          "seed": 2,
+          "validation_metrics": [
+            {
+              "cross_entropy": 2.4609217643737793,
+              "accuracy": 0.079
+            },
+            {
+              "cross_entropy": 0.5796310305595398,
+              "accuracy": 0.8008333333333333
+            },
+            {
+              "cross_entropy": 0.5021065473556519,
+              "accuracy": 0.8248333333333333
+            },
+            {
+              "cross_entropy": 0.44992300868034363,
+              "accuracy": 0.8363333333333334
+            },
+            {
+              "cross_entropy": 0.48360002040863037,
+              "accuracy": 0.8255
+            },
+            {
+              "cross_entropy": 0.42397037148475647,
+              "accuracy": 0.8446666666666667
+            },
+            {
+              "cross_entropy": 0.3989086151123047,
+              "accuracy": 0.8596666666666667
+            }
+          ]
+        },
+        {
+          "seed": 3,
+          "validation_metrics": [
+            {
+              "cross_entropy": 2.5995264053344727,
+              "accuracy": 0.08683333333333333
+            },
+            {
+              "cross_entropy": 0.591783881187439,
+              "accuracy": 0.7985
+            },
+            {
+              "cross_entropy": 0.4850008189678192,
+              "accuracy": 0.8343333333333334
+            },
+            {
+              "cross_entropy": 0.45284000039100647,
+              "accuracy": 0.842
+            },
+            {
+              "cross_entropy": 0.4868287742137909,
+              "accuracy": 0.8263333333333334
+            },
+            {
+              "cross_entropy": 0.4281090199947357,
+              "accuracy": 0.8476666666666667
+            },
+            {
+              "cross_entropy": 0.41192105412483215,
+              "accuracy": 0.8535
+            }
+          ]
+        },
+        {
+          "seed": 4,
+          "validation_metrics": [
+            {
+              "cross_entropy": 2.5856807231903076,
+              "accuracy": 0.11116666666666666
+            },
+            {
+              "cross_entropy": 0.5782750844955444,
+              "accuracy": 0.805
+            },
+            {
+              "cross_entropy": 0.5180728435516357,
+              "accuracy": 0.813
+            },
+            {
+              "cross_entropy": 0.4744986593723297,
+              "accuracy": 0.836
+            },
+            {
+              "cross_entropy": 0.4509950876235962,
+              "accuracy": 0.8433333333333334
+            },
+            {
+              "cross_entropy": 0.4519314765930176,
+              "accuracy": 0.8418333333333333
+            },
+            {
+              "cross_entropy": 0.4248729646205902,
+              "accuracy": 0.8466666666666667
+            }
+          ]
+        }
+      ],
+      "n_parameters": 55050,
+      "final_mean_sd": {
+        "cross_entropy": [
+          0.4165922522544861,
+          0.01350689139053058
+        ],
+        "accuracy": [
+          0.8507999999999999,
+          0.007082254819853186
+        ]
+      }
+    },
+    {
+      "width": 64,
+      "optimizer": "adam",
+      "learning_rate": 0.01,
+      "per_seed": [
+        {
+          "seed": 0,
+          "validation_metrics": [
+            {
+              "cross_entropy": 2.3885045051574707,
+              "accuracy": 0.10233333333333333
+            },
+            {
+              "cross_entropy": 0.5518056750297546,
+              "accuracy": 0.805
+            },
+            {
+              "cross_entropy": 0.47864991426467896,
+              "accuracy": 0.8228333333333333
+            },
+            {
+              "cross_entropy": 0.4816490113735199,
+              "accuracy": 0.8265
+            },
+            {
+              "cross_entropy": 0.4361461102962494,
+              "accuracy": 0.8476666666666667
+            },
+            {
+              "cross_entropy": 0.4135439395904541,
+              "accuracy": 0.8463333333333334
+            },
+            {
+              "cross_entropy": 0.4278101921081543,
+              "accuracy": 0.84
+            }
+          ]
+        },
+        {
+          "seed": 1,
+          "validation_metrics": [
+            {
+              "cross_entropy": 2.375819444656372,
+              "accuracy": 0.10233333333333333
+            },
+            {
+              "cross_entropy": 0.5379335880279541,
+              "accuracy": 0.8123333333333334
+            },
+            {
+              "cross_entropy": 0.46469515562057495,
+              "accuracy": 0.8383333333333334
+            },
+            {
+              "cross_entropy": 0.49882829189300537,
+              "accuracy": 0.807
+            },
+            {
+              "cross_entropy": 0.44819700717926025,
+              "accuracy": 0.8326666666666667
+            },
+            {
+              "cross_entropy": 0.40747150778770447,
+              "accuracy": 0.8538333333333333
+            },
+            {
+              "cross_entropy": 0.4030836522579193,
+              "accuracy": 0.8565
+            }
+          ]
+        },
+        {
+          "seed": 2,
+          "validation_metrics": [
+            {
+              "cross_entropy": 2.4609217643737793,
+              "accuracy": 0.079
+            },
+            {
+              "cross_entropy": 0.5439605712890625,
+              "accuracy": 0.8075
+            },
+            {
+              "cross_entropy": 0.45758047699928284,
+              "accuracy": 0.8386666666666667
+            },
+            {
+              "cross_entropy": 0.42884156107902527,
+              "accuracy": 0.8465
+            },
+            {
+              "cross_entropy": 0.4058363437652588,
+              "accuracy": 0.8511666666666666
+            },
+            {
+              "cross_entropy": 0.40102624893188477,
+              "accuracy": 0.8486666666666667
+            },
+            {
+              "cross_entropy": 0.38564515113830566,
+              "accuracy": 0.8671666666666666
+            }
+          ]
+        },
+        {
+          "seed": 3,
+          "validation_metrics": [
+            {
+              "cross_entropy": 2.5995264053344727,
+              "accuracy": 0.08683333333333333
+            },
+            {
+              "cross_entropy": 0.559709906578064,
+              "accuracy": 0.806
+            },
+            {
+              "cross_entropy": 0.4761078357696533,
+              "accuracy": 0.8321666666666667
+            },
+            {
+              "cross_entropy": 0.4495534598827362,
+              "accuracy": 0.8316666666666667
+            },
+            {
+              "cross_entropy": 0.43157872557640076,
+              "accuracy": 0.8446666666666667
+            },
+            {
+              "cross_entropy": 0.5211051106452942,
+              "accuracy": 0.8055
+            },
+            {
+              "cross_entropy": 0.4127712845802307,
+              "accuracy": 0.8485
+            }
+          ]
+        },
+        {
+          "seed": 4,
+          "validation_metrics": [
+            {
+              "cross_entropy": 2.5856807231903076,
+              "accuracy": 0.11116666666666666
+            },
+            {
+              "cross_entropy": 0.5218802690505981,
+              "accuracy": 0.822
+            },
+            {
+              "cross_entropy": 0.47860297560691833,
+              "accuracy": 0.8275
+            },
+            {
+              "cross_entropy": 0.48936107754707336,
+              "accuracy": 0.8238333333333333
+            },
+            {
+              "cross_entropy": 0.42413583397865295,
+              "accuracy": 0.8468333333333333
+            },
+            {
+              "cross_entropy": 0.47383755445480347,
+              "accuracy": 0.8341666666666666
+            },
+            {
+              "cross_entropy": 0.4739023447036743,
+              "accuracy": 0.8171666666666667
+            }
+          ]
+        }
+      ],
+      "n_parameters": 55050,
+      "final_mean_sd": {
+        "cross_entropy": [
+          0.42064252495765686,
+          0.033477867545494935
+        ],
+        "accuracy": [
+          0.8458666666666665,
+          0.018919566591230345
+        ]
+      }
+    },
+    {
+      "width": 64,
+      "optimizer": "adam",
+      "learning_rate": 0.05,
+      "per_seed": [
+        {
+          "seed": 0,
+          "validation_metrics": [
+            {
+              "cross_entropy": 2.3885045051574707,
+              "accuracy": 0.10233333333333333
+            },
+            {
+              "cross_entropy": 0.7537918090820312,
+              "accuracy": 0.6858333333333333
+            },
+            {
+              "cross_entropy": 0.6662693023681641,
+              "accuracy": 0.723
+            },
+            {
+              "cross_entropy": 0.6253172755241394,
+              "accuracy": 0.7493333333333333
+            },
+            {
+              "cross_entropy": 0.6466642022132874,
+              "accuracy": 0.7151666666666666
+            },
+            {
+              "cross_entropy": 0.5989827513694763,
+              "accuracy": 0.763
+            },
+            {
+              "cross_entropy": 0.6145690679550171,
+              "accuracy": 0.748
+            }
+          ]
+        },
+        {
+          "seed": 1,
+          "validation_metrics": [
+            {
+              "cross_entropy": 2.375819444656372,
+              "accuracy": 0.10233333333333333
+            },
+            {
+              "cross_entropy": 0.7724754214286804,
+              "accuracy": 0.6983333333333334
+            },
+            {
+              "cross_entropy": 0.586236834526062,
+              "accuracy": 0.7785
+            },
+            {
+              "cross_entropy": 0.6257919073104858,
+              "accuracy": 0.7615
+            },
+            {
+              "cross_entropy": 0.5816267132759094,
+              "accuracy": 0.7858333333333334
+            },
+            {
+              "cross_entropy": 0.6158803105354309,
+              "accuracy": 0.7843333333333333
+            },
+            {
+              "cross_entropy": 0.5596833229064941,
+              "accuracy": 0.7916666666666666
+            }
+          ]
+        },
+        {
+          "seed": 2,
+          "validation_metrics": [
+            {
+              "cross_entropy": 2.4609217643737793,
+              "accuracy": 0.079
+            },
+            {
+              "cross_entropy": 0.764981210231781,
+              "accuracy": 0.6931666666666667
+            },
+            {
+              "cross_entropy": 0.6770519018173218,
+              "accuracy": 0.7493333333333333
+            },
+            {
+              "cross_entropy": 0.6490030288696289,
+              "accuracy": 0.7508333333333334
+            },
+            {
+              "cross_entropy": 0.6533877849578857,
+              "accuracy": 0.7511666666666666
+            },
+            {
+              "cross_entropy": 0.7432894110679626,
+              "accuracy": 0.7073333333333334
+            },
+            {
+              "cross_entropy": 0.6263673305511475,
+              "accuracy": 0.7746666666666666
+            }
+          ]
+        },
+        {
+          "seed": 3,
+          "validation_metrics": [
+            {
+              "cross_entropy": 2.5995264053344727,
+              "accuracy": 0.08683333333333333
+            },
+            {
+              "cross_entropy": 0.6911399960517883,
+              "accuracy": 0.7471666666666666
+            },
+            {
+              "cross_entropy": 0.5727839469909668,
+              "accuracy": 0.7833333333333333
+            },
+            {
+              "cross_entropy": 0.5692133903503418,
+              "accuracy": 0.8093333333333333
+            },
+            {
+              "cross_entropy": 0.5498107671737671,
+              "accuracy": 0.815
+            },
+            {
+              "cross_entropy": 0.5722668766975403,
+              "accuracy": 0.8188333333333333
+            },
+            {
+              "cross_entropy": 0.5560664534568787,
+              "accuracy": 0.8216666666666667
+            }
+          ]
+        },
+        {
+          "seed": 4,
+          "validation_metrics": [
+            {
+              "cross_entropy": 2.5856807231903076,
+              "accuracy": 0.11116666666666666
+            },
+            {
+              "cross_entropy": 0.6846347451210022,
+              "accuracy": 0.7525
+            },
+            {
+              "cross_entropy": 0.5727030634880066,
+              "accuracy": 0.7891666666666667
+            },
+            {
+              "cross_entropy": 0.5768058896064758,
+              "accuracy": 0.799
+            },
+            {
+              "cross_entropy": 0.5430838465690613,
+              "accuracy": 0.8095
+            },
+            {
+              "cross_entropy": 0.6067880988121033,
+              "accuracy": 0.7831666666666667
+            },
+            {
+              "cross_entropy": 0.5311001539230347,
+              "accuracy": 0.8068333333333333
+            }
+          ]
+        }
+      ],
+      "n_parameters": 55050,
+      "final_mean_sd": {
+        "cross_entropy": [
+          0.5775572657585144,
+          0.040901992657600965
+        ],
+        "accuracy": [
+          0.7885666666666667,
+          0.028625843024946685
+        ]
+      }
+    }
+  ]
+}
