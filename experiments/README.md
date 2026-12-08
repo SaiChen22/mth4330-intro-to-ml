@@ -5,7 +5,7 @@ Owners, commands and settings are filled in once decided (see `docs/open-questio
 
 | # | Experiment | What is measured | Source | Owner | Status |
 |---|---|---|---|---|---|
-| 1 | Three-dataset comparison: our MLP vs. every baseline | dataset metrics, training time, parameter count; mean ± s.d. over 5 seeds | approval §4–5 | | not started |
+| 1 | Three-dataset comparison: our MLP vs. every baseline | dataset metrics, training time, parameter count; mean ± s.d. over 5 seeds | approval §4–5 | | [results available](../results/) |
 | 2 | [Initialisation and gradient flow: Xavier vs. He scaling](#e2-initialisation-and-gradient-flow) | activation second moments, gradient RMS, validation loss | approval §2 | Sai Kaung San | complete |
 | 3 | [Depth separation with composed tent maps](#e3-depth-separation) | exact representation and learned fits at matched parameter counts | approval §2 | Sai Kaung San | complete |
 | 4 | [Optimisation with SGD, momentum, and Adam](#e4-optimizer-comparison) | validation curves at three common learning rates | approval §2 | Sai Kaung San | complete |
