@@ -3,8 +3,8 @@
 MTH 4330 (Fall 2026) final project — **Leo Chen, Sai Kaung San, Priyanshu Rana**
 
 The repository includes a from-scratch NumPy MLP, benchmark results for all three datasets,
-a layer-by-layer PyTorch gradient check, and four completed studies on initialisation, depth,
-optimisers, and hyperparameters. See the [experiment figures](#experiment-figures) and the
+a layer-by-layer PyTorch gradient check, and studies on initialisation, depth, optimisers,
+hyperparameters, and model errors. See the [experiment figures](#experiment-figures) and the
 [study protocols](experiments/README.md).
 
 ## Project
@@ -68,7 +68,7 @@ The PyTorch autograd comparison lives in [`src/reference/`](src/reference/).
 - Preprocessing (scaling, one-hot encoding) fit on training data only.
 - Hyperparameters are selected on the validation set before scoring on the test set.
 - Benchmark results report the mean and sample standard deviation across five training seeds on one
-  fixed test set per dataset. E2–E5 track validation metrics across five training seeds on their
+  fixed test set per dataset. E2–E6 track validation results across five training seeds on their
   respective fixed validation sets.
 
 ## Experiments and results
@@ -80,8 +80,9 @@ The PyTorch autograd comparison lives in [`src/reference/`](src/reference/).
 | E3 · Depth separation on composed tent maps | [Depth separation figure](results/e3/depth_separation.png) · [Measurements](results/e3/measurements.json) · [Synthetic data and predictions](results/e3/tent_map_data.npz) |
 | E4 · SGD, momentum, and Adam | [Optimiser comparison](results/e4/optimizer_comparison.png) · [Measurements](results/e4/measurements.json) |
 | E5 · Width and learning-rate sensitivity | [Sensitivity figure](results/e5/hyperparameter_sensitivity.png) · [Measurements](results/e5/measurements.json) |
+| E6 · Failure analysis | [Fashion-MNIST confusion matrices](results/e6/fashion_validation_confusion.png) · [Changed-error gallery](results/e6/fashion_changed_errors.png) · [Adult error rates](results/e6/adult_validation_errors.png) · [Housing residuals](results/e6/housing_residuals_by_price_band.png) · [Measurements](results/e6/measurements.json) |
 
-The E2–E5 measurement files contain the run settings and per-seed results. See the
+The E2–E6 measurement files contain the run settings and per-seed results. See the
 [experiment index](experiments/README.md) for controls and findings.
 
 ## Experiment figures
@@ -103,6 +104,16 @@ The E2–E5 measurement files contain the run settings and per-seed results. See
 ### E5 · Hyperparameter sensitivity
 
 ![Fashion-MNIST validation loss and accuracy across Adam learning rates and hidden-layer widths](results/e5/hyperparameter_sensitivity.png)
+
+### E6 · Failure analysis
+
+![Logistic Regression and MLP validation confusion matrices for Fashion-MNIST](results/e6/fashion_validation_confusion.png)
+
+![Fashion-MNIST images illustrating errors corrected and introduced by the MLP](results/e6/fashion_changed_errors.png)
+
+![Adult Census Income validation confusion matrices and false-positive and false-negative rates](results/e6/adult_validation_errors.png)
+
+![California Housing validation residual distributions and RMSE for the MLP and histogram gradient boosting by observed price band](results/e6/housing_residuals_by_price_band.png)
 
 ## Correctness checks
 
@@ -180,11 +191,11 @@ Run the tests with `python -m pytest -q`.
 ```bash
 python scripts/summarize_results.py                    # print the saved benchmark summaries
 python scripts/reproduce_results.py fmnist adult housing  # rerun the three benchmarks
-python scripts/reproduce_results.py e2 e3 e4 e5          # regenerate study data and figures
+python scripts/reproduce_results.py e2 e3 e4 e5 e6       # regenerate study data and figures
 ```
 
-Run these commands from the repository root. The benchmark and the Fashion-MNIST studies
-(E2, E4, and E5) use the files from `python scripts/download_data.py`. E3 generates its own
+Run these commands from the repository root. The benchmark and the dataset studies
+(E2, E4, E5, and E6) use the files from `python scripts/download_data.py`. E3 generates its own
 synthetic data and can be run separately with `python scripts/reproduce_results.py e3`.
 
 ## Milestones

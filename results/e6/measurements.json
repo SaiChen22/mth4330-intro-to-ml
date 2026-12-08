@@ -1,0 +1,2576 @@
+{
+  "settings": {
+    "split": "validation",
+    "split_seed": 4330,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "display_seed": 0,
+    "numpy_version": "2.4.6",
+    "scikit_learn_version": "1.9.1",
+    "example_rule": "first three matching validation row positions per group"
+  },
+  "fashion_mnist": {
+    "training_examples": 54000,
+    "validation_examples": 6000,
+    "class_names": [
+      "T-shirt/top",
+      "Trouser",
+      "Pullover",
+      "Dress",
+      "Coat",
+      "Sandal",
+      "Shirt",
+      "Sneaker",
+      "Bag",
+      "Ankle boot"
+    ],
+    "settings": {
+      "logistic": {
+        "selected": {
+          "C": 0.1
+        }
+      },
+      "mlp": {
+        "selected": {
+          "width": 128,
+          "lr": 0.001
+        },
+        "activation": "relu",
+        "init": "he",
+        "weight_decay": 0.0,
+        "dropout": 0.0,
+        "optimizer": "adam",
+        "batch_size": 128,
+        "epochs": 50,
+        "patience": 5
+      },
+      "mlp_dtype": "float32",
+      "mlp_epochs_by_seed": [
+        17,
+        15,
+        20,
+        24,
+        21
+      ]
+    },
+    "pair_selection": "largest off-diagonal sum of both directions in the seed-0 logistic validation matrix; ties by class ID",
+    "pair": [
+      0,
+      6
+    ],
+    "logistic_pair_confusions": [
+      52,
+      83
+    ],
+    "mlp_pair_confusions": [
+      48,
+      56
+    ],
+    "confusion_matrices": {
+      "mlp": [
+        [
+          [
+            520,
+            4,
+            8,
+            12,
+            2,
+            0,
+            48,
+            0,
+            6,
+            0
+          ],
+          [
+            4,
+            587,
+            2,
+            7,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            8,
+            1,
+            468,
+            7,
+            70,
+            0,
+            42,
+            0,
+            4,
+            0
+          ],
+          [
+            15,
+            7,
+            2,
+            539,
+            21,
+            1,
+            12,
+            0,
+            3,
+            0
+          ],
+          [
+            1,
+            5,
+            20,
+            9,
+            541,
+            0,
+            21,
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            585,
+            0,
+            10,
+            1,
+            3
+          ],
+          [
+            56,
+            5,
+            35,
+            13,
+            54,
+            0,
+            429,
+            0,
+            8,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            16,
+            0,
+            575,
+            0,
+            9
+          ],
+          [
+            3,
+            0,
+            1,
+            0,
+            0,
+            0,
+            2,
+            0,
+            594,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0,
+            16,
+            0,
+            19,
+            0,
+            563
+          ]
+        ],
+        [
+          [
+            516,
+            1,
+            8,
+            20,
+            2,
+            0,
+            49,
+            0,
+            4,
+            0
+          ],
+          [
+            1,
+            584,
+            3,
+            11,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            10,
+            0,
+            497,
+            5,
+            37,
+            0,
+            50,
+            0,
+            1,
+            0
+          ],
+          [
+            13,
+            5,
+            0,
+            556,
+            15,
+            0,
+            9,
+            0,
+            1,
+            1
+          ],
+          [
+            3,
+            0,
+            48,
+            17,
+            479,
+            0,
+            53,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            561,
+            0,
+            17,
+            1,
+            19
+          ],
+          [
+            62,
+            3,
+            37,
+            16,
+            37,
+            0,
+            443,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            9,
+            0,
+            554,
+            0,
+            37
+          ],
+          [
+            7,
+            0,
+            3,
+            3,
+            0,
+            0,
+            6,
+            3,
+            578,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            6,
+            0,
+            592
+          ]
+        ],
+        [
+          [
+            508,
+            4,
+            9,
+            18,
+            3,
+            0,
+            52,
+            0,
+            6,
+            0
+          ],
+          [
+            1,
+            591,
+            1,
+            6,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            1,
+            494,
+            6,
+            39,
+            0,
+            52,
+            0,
+            4,
+            0
+          ],
+          [
+            8,
+            11,
+            0,
+            541,
+            25,
+            0,
+            12,
+            0,
+            3,
+            0
+          ],
+          [
+            2,
+            2,
+            44,
+            8,
+            515,
+            0,
+            29,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            569,
+            0,
+            20,
+            1,
+            10
+          ],
+          [
+            66,
+            3,
+            34,
+            12,
+            41,
+            0,
+            435,
+            0,
+            9,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            5,
+            0,
+            574,
+            0,
+            21
+          ],
+          [
+            1,
+            0,
+            4,
+            1,
+            0,
+            0,
+            2,
+            1,
+            591,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            0,
+            0,
+            4,
+            0,
+            20,
+            0,
+            574
+          ]
+        ],
+        [
+          [
+            503,
+            2,
+            6,
+            8,
+            4,
+            0,
+            73,
+            0,
+            4,
+            0
+          ],
+          [
+            1,
+            589,
+            1,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            1,
+            486,
+            4,
+            43,
+            0,
+            61,
+            0,
+            3,
+            0
+          ],
+          [
+            14,
+            4,
+            1,
+            539,
+            17,
+            0,
+            23,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            43,
+            9,
+            507,
+            0,
+            39,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            585,
+            1,
+            8,
+            1,
+            5
+          ],
+          [
+            43,
+            2,
+            35,
+            15,
+            34,
+            0,
+            466,
+            0,
+            5,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            14,
+            0,
+            577,
+            0,
+            9
+          ],
+          [
+            2,
+            0,
+            1,
+            1,
+            1,
+            1,
+            7,
+            1,
+            586,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            5,
+            0,
+            28,
+            1,
+            565
+          ]
+        ],
+        [
+          [
+            530,
+            1,
+            11,
+            6,
+            4,
+            0,
+            44,
+            0,
+            4,
+            0
+          ],
+          [
+            2,
+            586,
+            1,
+            8,
+            0,
+            0,
+            3,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            1,
+            476,
+            5,
+            65,
+            0,
+            47,
+            0,
+            2,
+            0
+          ],
+          [
+            23,
+            3,
+            1,
+            528,
+            31,
+            1,
+            12,
+            0,
+            1,
+            0
+          ],
+          [
+            3,
+            0,
+            28,
+            3,
+            531,
+            0,
+            35,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            0,
+            570,
+            0,
+            19,
+            0,
+            9
+          ],
+          [
+            67,
+            2,
+            32,
+            12,
+            45,
+            0,
+            439,
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            8,
+            0,
+            579,
+            0,
+            13
+          ],
+          [
+            2,
+            0,
+            3,
+            1,
+            0,
+            0,
+            5,
+            1,
+            588,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            1,
+            8,
+            0,
+            21,
+            0,
+            569
+          ]
+        ]
+      ],
+      "logistic": [
+        [
+          [
+            496,
+            3,
+            5,
+            33,
+            4,
+            0,
+            52,
+            0,
+            6,
+            1
+          ],
+          [
+            3,
+            576,
+            4,
+            14,
+            1,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            9,
+            2,
+            444,
+            6,
+            70,
+            0,
+            61,
+            0,
+            8,
+            0
+          ],
+          [
+            18,
+            5,
+            4,
+            541,
+            16,
+            0,
+            13,
+            1,
+            2,
+            0
+          ],
+          [
+            2,
+            0,
+            45,
+            16,
+            474,
+            0,
+            61,
+            0,
+            2,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            2,
+            0,
+            558,
+            0,
+            28,
+            1,
+            9
+          ],
+          [
+            83,
+            3,
+            62,
+            24,
+            50,
+            0,
+            366,
+            0,
+            12,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20,
+            0,
+            559,
+            1,
+            20
+          ],
+          [
+            5,
+            0,
+            2,
+            3,
+            0,
+            3,
+            10,
+            5,
+            572,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            11,
+            0,
+            22,
+            0,
+            565
+          ]
+        ],
+        [
+          [
+            496,
+            3,
+            5,
+            33,
+            4,
+            0,
+            52,
+            0,
+            6,
+            1
+          ],
+          [
+            3,
+            576,
+            4,
+            14,
+            1,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            9,
+            2,
+            444,
+            6,
+            70,
+            0,
+            61,
+            0,
+            8,
+            0
+          ],
+          [
+            18,
+            5,
+            4,
+            541,
+            16,
+            0,
+            13,
+            1,
+            2,
+            0
+          ],
+          [
+            2,
+            0,
+            45,
+            16,
+            474,
+            0,
+            61,
+            0,
+            2,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            2,
+            0,
+            558,
+            0,
+            28,
+            1,
+            9
+          ],
+          [
+            83,
+            3,
+            62,
+            24,
+            50,
+            0,
+            366,
+            0,
+            12,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20,
+            0,
+            559,
+            1,
+            20
+          ],
+          [
+            5,
+            0,
+            2,
+            3,
+            0,
+            3,
+            10,
+            5,
+            572,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            11,
+            0,
+            22,
+            0,
+            565
+          ]
+        ],
+        [
+          [
+            496,
+            3,
+            5,
+            33,
+            4,
+            0,
+            52,
+            0,
+            6,
+            1
+          ],
+          [
+            3,
+            576,
+            4,
+            14,
+            1,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            9,
+            2,
+            444,
+            6,
+            70,
+            0,
+            61,
+            0,
+            8,
+            0
+          ],
+          [
+            18,
+            5,
+            4,
+            541,
+            16,
+            0,
+            13,
+            1,
+            2,
+            0
+          ],
+          [
+            2,
+            0,
+            45,
+            16,
+            474,
+            0,
+            61,
+            0,
+            2,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            2,
+            0,
+            558,
+            0,
+            28,
+            1,
+            9
+          ],
+          [
+            83,
+            3,
+            62,
+            24,
+            50,
+            0,
+            366,
+            0,
+            12,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20,
+            0,
+            559,
+            1,
+            20
+          ],
+          [
+            5,
+            0,
+            2,
+            3,
+            0,
+            3,
+            10,
+            5,
+            572,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            11,
+            0,
+            22,
+            0,
+            565
+          ]
+        ],
+        [
+          [
+            496,
+            3,
+            5,
+            33,
+            4,
+            0,
+            52,
+            0,
+            6,
+            1
+          ],
+          [
+            3,
+            576,
+            4,
+            14,
+            1,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            9,
+            2,
+            444,
+            6,
+            70,
+            0,
+            61,
+            0,
+            8,
+            0
+          ],
+          [
+            18,
+            5,
+            4,
+            541,
+            16,
+            0,
+            13,
+            1,
+            2,
+            0
+          ],
+          [
+            2,
+            0,
+            45,
+            16,
+            474,
+            0,
+            61,
+            0,
+            2,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            2,
+            0,
+            558,
+            0,
+            28,
+            1,
+            9
+          ],
+          [
+            83,
+            3,
+            62,
+            24,
+            50,
+            0,
+            366,
+            0,
+            12,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20,
+            0,
+            559,
+            1,
+            20
+          ],
+          [
+            5,
+            0,
+            2,
+            3,
+            0,
+            3,
+            10,
+            5,
+            572,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            11,
+            0,
+            22,
+            0,
+            565
+          ]
+        ],
+        [
+          [
+            496,
+            3,
+            5,
+            33,
+            4,
+            0,
+            52,
+            0,
+            6,
+            1
+          ],
+          [
+            3,
+            576,
+            4,
+            14,
+            1,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            9,
+            2,
+            444,
+            6,
+            70,
+            0,
+            61,
+            0,
+            8,
+            0
+          ],
+          [
+            18,
+            5,
+            4,
+            541,
+            16,
+            0,
+            13,
+            1,
+            2,
+            0
+          ],
+          [
+            2,
+            0,
+            45,
+            16,
+            474,
+            0,
+            61,
+            0,
+            2,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            2,
+            0,
+            558,
+            0,
+            28,
+            1,
+            9
+          ],
+          [
+            83,
+            3,
+            62,
+            24,
+            50,
+            0,
+            366,
+            0,
+            12,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20,
+            0,
+            559,
+            1,
+            20
+          ],
+          [
+            5,
+            0,
+            2,
+            3,
+            0,
+            3,
+            10,
+            5,
+            572,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            11,
+            0,
+            22,
+            0,
+            565
+          ]
+        ]
+      ]
+    },
+    "counts_by_class": [
+      {
+        "class_id": 0,
+        "class_name": "T-shirt/top",
+        "per_seed": [
+          {
+            "seed": 0,
+            "support": 600,
+            "logistic_errors": 104,
+            "mlp_errors": 80,
+            "corrected": 51,
+            "introduced": 27,
+            "corrected_from_other_class": 23,
+            "introduced_to_other_class": 21
+          },
+          {
+            "seed": 1,
+            "support": 600,
+            "logistic_errors": 104,
+            "mlp_errors": 84,
+            "corrected": 44,
+            "introduced": 24,
+            "corrected_from_other_class": 22,
+            "introduced_to_other_class": 18
+          },
+          {
+            "seed": 2,
+            "support": 600,
+            "logistic_errors": 104,
+            "mlp_errors": 92,
+            "corrected": 37,
+            "introduced": 25,
+            "corrected_from_other_class": 18,
+            "introduced_to_other_class": 19
+          },
+          {
+            "seed": 3,
+            "support": 600,
+            "logistic_errors": 104,
+            "mlp_errors": 97,
+            "corrected": 35,
+            "introduced": 28,
+            "corrected_from_other_class": 14,
+            "introduced_to_other_class": 26
+          },
+          {
+            "seed": 4,
+            "support": 600,
+            "logistic_errors": 104,
+            "mlp_errors": 70,
+            "corrected": 48,
+            "introduced": 14,
+            "corrected_from_other_class": 21,
+            "introduced_to_other_class": 12
+          }
+        ],
+        "mean_sd": {
+          "logistic_errors": [
+            104.0,
+            0.0
+          ],
+          "mlp_errors": [
+            84.6,
+            10.526157893552615
+          ],
+          "corrected": [
+            43.0,
+            6.892024376045111
+          ],
+          "introduced": [
+            23.6,
+            5.594640292279745
+          ]
+        }
+      },
+      {
+        "class_id": 6,
+        "class_name": "Shirt",
+        "per_seed": [
+          {
+            "seed": 0,
+            "support": 600,
+            "logistic_errors": 234,
+            "mlp_errors": 171,
+            "corrected": 96,
+            "introduced": 33,
+            "corrected_from_other_class": 43,
+            "introduced_to_other_class": 9
+          },
+          {
+            "seed": 1,
+            "support": 600,
+            "logistic_errors": 234,
+            "mlp_errors": 157,
+            "corrected": 103,
+            "introduced": 26,
+            "corrected_from_other_class": 37,
+            "introduced_to_other_class": 11
+          },
+          {
+            "seed": 2,
+            "support": 600,
+            "logistic_errors": 234,
+            "mlp_errors": 165,
+            "corrected": 102,
+            "introduced": 33,
+            "corrected_from_other_class": 32,
+            "introduced_to_other_class": 13
+          },
+          {
+            "seed": 3,
+            "support": 600,
+            "logistic_errors": 234,
+            "mlp_errors": 134,
+            "corrected": 129,
+            "introduced": 29,
+            "corrected_from_other_class": 51,
+            "introduced_to_other_class": 9
+          },
+          {
+            "seed": 4,
+            "support": 600,
+            "logistic_errors": 234,
+            "mlp_errors": 161,
+            "corrected": 103,
+            "introduced": 30,
+            "corrected_from_other_class": 32,
+            "introduced_to_other_class": 10
+          }
+        ],
+        "mean_sd": {
+          "logistic_errors": [
+            234.0,
+            0.0
+          ],
+          "mlp_errors": [
+            157.6,
+            14.17039166713468
+          ],
+          "corrected": [
+            106.6,
+            12.856904759700134
+          ],
+          "introduced": [
+            30.2,
+            2.949576240750525
+          ]
+        }
+      }
+    ],
+    "displayed_example_groups": [
+      {
+        "class_id": 0,
+        "outcome": "corrected",
+        "count": 51,
+        "examples": [
+          {
+            "validation_row": 3,
+            "logistic_prediction": 3,
+            "mlp_prediction": 0
+          },
+          {
+            "validation_row": 221,
+            "logistic_prediction": 6,
+            "mlp_prediction": 0
+          },
+          {
+            "validation_row": 284,
+            "logistic_prediction": 9,
+            "mlp_prediction": 0
+          }
+        ]
+      },
+      {
+        "class_id": 0,
+        "outcome": "introduced",
+        "count": 27,
+        "examples": [
+          {
+            "validation_row": 449,
+            "logistic_prediction": 0,
+            "mlp_prediction": 6
+          },
+          {
+            "validation_row": 703,
+            "logistic_prediction": 0,
+            "mlp_prediction": 6
+          },
+          {
+            "validation_row": 728,
+            "logistic_prediction": 0,
+            "mlp_prediction": 6
+          }
+        ]
+      },
+      {
+        "class_id": 6,
+        "outcome": "corrected",
+        "count": 96,
+        "examples": [
+          {
+            "validation_row": 2,
+            "logistic_prediction": 0,
+            "mlp_prediction": 6
+          },
+          {
+            "validation_row": 118,
+            "logistic_prediction": 0,
+            "mlp_prediction": 6
+          },
+          {
+            "validation_row": 123,
+            "logistic_prediction": 0,
+            "mlp_prediction": 6
+          }
+        ]
+      },
+      {
+        "class_id": 6,
+        "outcome": "introduced",
+        "count": 33,
+        "examples": [
+          {
+            "validation_row": 325,
+            "logistic_prediction": 6,
+            "mlp_prediction": 3
+          },
+          {
+            "validation_row": 508,
+            "logistic_prediction": 6,
+            "mlp_prediction": 0
+          },
+          {
+            "validation_row": 781,
+            "logistic_prediction": 6,
+            "mlp_prediction": 4
+          }
+        ]
+      }
+    ]
+  },
+  "adult_census_income": {
+    "training_examples": 34189,
+    "validation_examples": 7326,
+    "class_names": [
+      "\u2264$50k",
+      ">$50k"
+    ],
+    "settings": {
+      "logistic": {
+        "selected": {
+          "C": 1
+        }
+      },
+      "mlp": {
+        "selected": {
+          "width": 64,
+          "lr": 0.01
+        },
+        "activation": "relu",
+        "init": "he",
+        "weight_decay": 0.0,
+        "dropout": 0.0,
+        "optimizer": "adam",
+        "batch_size": 128,
+        "epochs": 50,
+        "patience": 5
+      },
+      "mlp_dtype": "float64",
+      "mlp_epochs_by_seed": [
+        9,
+        9,
+        10,
+        8,
+        6
+      ],
+      "threshold": 0.5,
+      "threshold_ties": "label 0"
+    },
+    "confusion_matrices": {
+      "mlp": [
+        [
+          [
+            5150,
+            423
+          ],
+          [
+            646,
+            1107
+          ]
+        ],
+        [
+          [
+            5179,
+            394
+          ],
+          [
+            691,
+            1062
+          ]
+        ],
+        [
+          [
+            5284,
+            289
+          ],
+          [
+            807,
+            946
+          ]
+        ],
+        [
+          [
+            5115,
+            458
+          ],
+          [
+            621,
+            1132
+          ]
+        ],
+        [
+          [
+            5263,
+            310
+          ],
+          [
+            770,
+            983
+          ]
+        ]
+      ],
+      "logistic": [
+        [
+          [
+            5164,
+            409
+          ],
+          [
+            693,
+            1060
+          ]
+        ],
+        [
+          [
+            5164,
+            409
+          ],
+          [
+            693,
+            1060
+          ]
+        ],
+        [
+          [
+            5164,
+            409
+          ],
+          [
+            693,
+            1060
+          ]
+        ],
+        [
+          [
+            5164,
+            409
+          ],
+          [
+            693,
+            1060
+          ]
+        ],
+        [
+          [
+            5164,
+            409
+          ],
+          [
+            693,
+            1060
+          ]
+        ]
+      ]
+    },
+    "counts_by_class": [
+      {
+        "class_id": 0,
+        "class_name": "\u2264$50k",
+        "per_seed": [
+          {
+            "seed": 0,
+            "support": 5573,
+            "logistic_errors": 409,
+            "mlp_errors": 423,
+            "corrected": 80,
+            "introduced": 94
+          },
+          {
+            "seed": 1,
+            "support": 5573,
+            "logistic_errors": 409,
+            "mlp_errors": 394,
+            "corrected": 99,
+            "introduced": 84
+          },
+          {
+            "seed": 2,
+            "support": 5573,
+            "logistic_errors": 409,
+            "mlp_errors": 289,
+            "corrected": 157,
+            "introduced": 37
+          },
+          {
+            "seed": 3,
+            "support": 5573,
+            "logistic_errors": 409,
+            "mlp_errors": 458,
+            "corrected": 74,
+            "introduced": 123
+          },
+          {
+            "seed": 4,
+            "support": 5573,
+            "logistic_errors": 409,
+            "mlp_errors": 310,
+            "corrected": 120,
+            "introduced": 21
+          }
+        ]
+      },
+      {
+        "class_id": 1,
+        "class_name": ">$50k",
+        "per_seed": [
+          {
+            "seed": 0,
+            "support": 1753,
+            "logistic_errors": 693,
+            "mlp_errors": 646,
+            "corrected": 121,
+            "introduced": 74
+          },
+          {
+            "seed": 1,
+            "support": 1753,
+            "logistic_errors": 693,
+            "mlp_errors": 691,
+            "corrected": 104,
+            "introduced": 102
+          },
+          {
+            "seed": 2,
+            "support": 1753,
+            "logistic_errors": 693,
+            "mlp_errors": 807,
+            "corrected": 53,
+            "introduced": 167
+          },
+          {
+            "seed": 3,
+            "support": 1753,
+            "logistic_errors": 693,
+            "mlp_errors": 621,
+            "corrected": 130,
+            "introduced": 58
+          },
+          {
+            "seed": 4,
+            "support": 1753,
+            "logistic_errors": 693,
+            "mlp_errors": 770,
+            "corrected": 35,
+            "introduced": 112
+          }
+        ]
+      }
+    ],
+    "error_rates": {
+      "mlp": {
+        "per_seed": [
+          {
+            "seed": 0,
+            "false_positive_rate": 0.07590166876009331,
+            "false_negative_rate": 0.3685111237877924
+          },
+          {
+            "seed": 1,
+            "false_positive_rate": 0.07069800825408218,
+            "false_negative_rate": 0.3941814033086138
+          },
+          {
+            "seed": 2,
+            "false_positive_rate": 0.05185716849093845,
+            "false_negative_rate": 0.46035367940673133
+          },
+          {
+            "seed": 3,
+            "false_positive_rate": 0.08218194868114122,
+            "false_negative_rate": 0.354249857387336
+          },
+          {
+            "seed": 4,
+            "false_positive_rate": 0.0556253364435672,
+            "false_negative_rate": 0.4392470051340559
+          }
+        ],
+        "mean_sd": {
+          "false_positive_rate": [
+            0.06725282612596448,
+            0.013055413143620765
+          ],
+          "false_negative_rate": [
+            0.4033086138049059,
+            0.04540550722384039
+          ]
+        }
+      },
+      "logistic": {
+        "per_seed": [
+          {
+            "seed": 0,
+            "false_positive_rate": 0.07338955679167414,
+            "false_negative_rate": 0.3953223046206503
+          },
+          {
+            "seed": 1,
+            "false_positive_rate": 0.07338955679167414,
+            "false_negative_rate": 0.3953223046206503
+          },
+          {
+            "seed": 2,
+            "false_positive_rate": 0.07338955679167414,
+            "false_negative_rate": 0.3953223046206503
+          },
+          {
+            "seed": 3,
+            "false_positive_rate": 0.07338955679167414,
+            "false_negative_rate": 0.3953223046206503
+          },
+          {
+            "seed": 4,
+            "false_positive_rate": 0.07338955679167414,
+            "false_negative_rate": 0.3953223046206503
+          }
+        ],
+        "mean_sd": {
+          "false_positive_rate": [
+            0.07338955679167414,
+            0.0
+          ],
+          "false_negative_rate": [
+            0.3953223046206503,
+            0.0
+          ]
+        }
+      }
+    }
+  },
+  "california_housing": {
+    "training_examples": 14448,
+    "validation_examples": 3096,
+    "settings": {
+      "hgb": {
+        "selected": {
+          "learning_rate": 0.1
+        }
+      },
+      "mlp": {
+        "selected": {
+          "width": 64,
+          "lr": 0.01
+        },
+        "activation": "relu",
+        "init": "he",
+        "weight_decay": 0.0,
+        "dropout": 0.0,
+        "optimizer": "adam",
+        "batch_size": 128,
+        "epochs": 50,
+        "patience": 5
+      },
+      "mlp_dtype": "float64",
+      "mlp_epochs_by_seed": [
+        33,
+        11,
+        24,
+        38,
+        40
+      ]
+    },
+    "residual_definition": "prediction minus observed price, in thousands of dollars",
+    "observed_price_cuts_kusd": [
+      100,
+      200,
+      300,
+      400,
+      500
+    ],
+    "gap_contribution_definition": "(MLP squared error sum minus HGB squared error sum) in the band, divided by total validation rows",
+    "overall_mean_sd": {
+      "mlp": {
+        "mean_residual_kusd": [
+          1.4827315728159915,
+          2.680072156120987
+        ],
+        "mae_kusd": [
+          36.1690524130851,
+          1.9274781475079499
+        ],
+        "rmse_kusd": [
+          52.907049859665996,
+          1.917011747015151
+        ]
+      },
+      "hgb": {
+        "mean_residual_kusd": [
+          -0.20825631241258752,
+          0.1261656253738824
+        ],
+        "mae_kusd": [
+          31.292185748438374,
+          0.11581155213612018
+        ],
+        "rmse_kusd": [
+          46.35095879306531,
+          0.1186102122252055
+        ]
+      }
+    },
+    "bands": [
+      {
+        "label": "<100",
+        "n": 531,
+        "per_seed": [
+          {
+            "seed": 0,
+            "mlp": {
+              "mean_residual_kusd": 18.186688350406595,
+              "mae_kusd": 23.61501595275046,
+              "rmse_kusd": 34.118602621047444
+            },
+            "hgb": {
+              "mean_residual_kusd": 18.962692230496785,
+              "mae_kusd": 21.9197240030018,
+              "rmse_kusd": 29.809918764488007
+            },
+            "mse_gap_contribution_kusd_squared": 47.24249853484509
+          },
+          {
+            "seed": 1,
+            "mlp": {
+              "mean_residual_kusd": 24.422252946090637,
+              "mae_kusd": 28.778243442694155,
+              "rmse_kusd": 39.65421448039102
+            },
+            "hgb": {
+              "mean_residual_kusd": 19.234639370067104,
+              "mae_kusd": 21.98305067964418,
+              "rmse_kusd": 30.693382407287977
+            },
+            "mse_gap_contribution_kusd_squared": 108.1162998399809
+          },
+          {
+            "seed": 2,
+            "mlp": {
+              "mean_residual_kusd": 20.159336148225034,
+              "mae_kusd": 23.437995279660417,
+              "rmse_kusd": 34.05035843511488
+            },
+            "hgb": {
+              "mean_residual_kusd": 18.894158691467076,
+              "mae_kusd": 22.321137347953385,
+              "rmse_kusd": 30.69548932099475
+            },
+            "mse_gap_contribution_kusd_squared": 37.25470014350375
+          },
+          {
+            "seed": 3,
+            "mlp": {
+              "mean_residual_kusd": 16.445267343029315,
+              "mae_kusd": 22.169820229491023,
+              "rmse_kusd": 31.635692728753284
+            },
+            "hgb": {
+              "mean_residual_kusd": 19.256760158976974,
+              "mae_kusd": 22.093682517875216,
+              "rmse_kusd": 30.293598871309676
+            },
+            "mse_gap_contribution_kusd_squared": 14.255175550245438
+          },
+          {
+            "seed": 4,
+            "mlp": {
+              "mean_residual_kusd": 18.627831263723944,
+              "mae_kusd": 22.447630419030816,
+              "rmse_kusd": 32.538936091928264
+            },
+            "hgb": {
+              "mean_residual_kusd": 18.54953300921012,
+              "mae_kusd": 21.722750815590857,
+              "rmse_kusd": 29.9176791597606
+            },
+            "mse_gap_contribution_kusd_squared": 28.078997981409504
+          }
+        ],
+        "mean_sd": {
+          "mlp": {
+            "mean_residual_kusd": [
+              19.568275210295106,
+              3.0189753269531816
+            ],
+            "mae_kusd": [
+              24.089741064725374,
+              2.6932700586266325
+            ],
+            "rmse_kusd": [
+              34.39956087144698,
+              3.1190205237523134
+            ]
+          },
+          "hgb": {
+            "mean_residual_kusd": [
+              18.979556692043612,
+              0.28913946940487323
+            ],
+            "mae_kusd": [
+              22.008069072813086,
+              0.22089515959826608
+            ],
+            "rmse_kusd": [
+              30.282013704768207,
+              0.41711323523552274
+            ]
+          }
+        },
+        "mean_mse_gap_contribution_kusd_squared": 46.98953440999694
+      },
+      {
+        "label": "100\u2013<200",
+        "n": 1259,
+        "per_seed": [
+          {
+            "seed": 0,
+            "mlp": {
+              "mean_residual_kusd": 11.53208837172112,
+              "mae_kusd": 25.60397221766126,
+              "rmse_kusd": 35.81473272773705
+            },
+            "hgb": {
+              "mean_residual_kusd": 9.075714985970855,
+              "mae_kusd": 22.702258020745358,
+              "rmse_kusd": 31.800459840870122
+            },
+            "mse_gap_contribution_kusd_squared": 110.37633247544365
+          },
+          {
+            "seed": 1,
+            "mlp": {
+              "mean_residual_kusd": 18.62209058460766,
+              "mae_kusd": 30.901050648055378,
+              "rmse_kusd": 42.6093003902686
+            },
+            "hgb": {
+              "mean_residual_kusd": 8.324639582947777,
+              "mae_kusd": 22.38204949964944,
+              "rmse_kusd": 31.42637238603924
+            },
+            "mse_gap_contribution_kusd_squared": 336.68311317451133
+          },
+          {
+            "seed": 2,
+            "mlp": {
+              "mean_residual_kusd": 12.273446391263754,
+              "mae_kusd": 26.301759739070327,
+              "rmse_kusd": 37.043526249469394
+            },
+            "hgb": {
+              "mean_residual_kusd": 8.492818097437043,
+              "mae_kusd": 22.526307495465417,
+              "rmse_kusd": 31.46224785989747
+            },
+            "mse_gap_contribution_kusd_squared": 155.48397736313262
+          },
+          {
+            "seed": 3,
+            "mlp": {
+              "mean_residual_kusd": 12.80778989636342,
+              "mae_kusd": 25.808445457614003,
+              "rmse_kusd": 36.22216048321157
+            },
+            "hgb": {
+              "mean_residual_kusd": 8.876535649810192,
+              "mae_kusd": 23.141787860926346,
+              "rmse_kusd": 32.71955321663315
+            },
+            "mse_gap_contribution_kusd_squared": 98.19701742431673
+          },
+          {
+            "seed": 4,
+            "mlp": {
+              "mean_residual_kusd": 12.416329487339429,
+              "mae_kusd": 26.612025141680995,
+              "rmse_kusd": 37.10690494357347
+            },
+            "hgb": {
+              "mean_residual_kusd": 8.623054711100107,
+              "mae_kusd": 22.67478463969585,
+              "rmse_kusd": 32.1879205671013
+            },
+            "mse_gap_contribution_kusd_squared": 138.61206283857686
+          }
+        ],
+        "mean_sd": {
+          "mlp": {
+            "mean_residual_kusd": [
+              13.530348946259076,
+              2.8836527705168047
+            ],
+            "mae_kusd": [
+              27.04545064081639,
+              2.1917246122718805
+            ],
+            "rmse_kusd": [
+              37.75932495885202,
+              2.766070991700955
+            ]
+          },
+          "hgb": {
+            "mean_residual_kusd": [
+              8.678552605453195,
+              0.2999028982837063
+            ],
+            "mae_kusd": [
+              22.68543750329648,
+              0.2854902372973105
+            ],
+            "rmse_kusd": [
+              31.91931077410826,
+              0.542807400009545
+            ]
+          }
+        },
+        "mean_mse_gap_contribution_kusd_squared": 167.87050065519625
+      },
+      {
+        "label": "200\u2013<300",
+        "n": 716,
+        "per_seed": [
+          {
+            "seed": 0,
+            "mlp": {
+              "mean_residual_kusd": -1.8210754818613075,
+              "mae_kusd": 35.79770585257463,
+              "rmse_kusd": 45.599685131720705
+            },
+            "hgb": {
+              "mean_residual_kusd": -1.2154515054890271,
+              "mae_kusd": 32.53953117898803,
+              "rmse_kusd": 42.585559810133574
+            },
+            "mse_gap_contribution_kusd_squared": 61.47086172966342
+          },
+          {
+            "seed": 1,
+            "mlp": {
+              "mean_residual_kusd": 3.9756423645290933,
+              "mae_kusd": 39.99144834978711,
+              "rmse_kusd": 50.66452529725164
+            },
+            "hgb": {
+              "mean_residual_kusd": -1.1213350057924099,
+              "mae_kusd": 32.012823482566326,
+              "rmse_kusd": 41.72759285958885
+            },
+            "mse_gap_contribution_kusd_squared": 190.95694970995237
+          },
+          {
+            "seed": 2,
+            "mlp": {
+              "mean_residual_kusd": -0.16216941899281945,
+              "mae_kusd": 37.64957247446952,
+              "rmse_kusd": 48.38196560015653
+            },
+            "hgb": {
+              "mean_residual_kusd": -0.7758186275915392,
+              "mae_kusd": 32.12332356419249,
+              "rmse_kusd": 41.91100815265225
+            },
+            "mse_gap_contribution_kusd_squared": 135.1246464888699
+          },
+          {
+            "seed": 3,
+            "mlp": {
+              "mean_residual_kusd": 0.1299906709412495,
+              "mae_kusd": 35.28952226997568,
+              "rmse_kusd": 45.927952594074085
+            },
+            "hgb": {
+              "mean_residual_kusd": -1.334985476338716,
+              "mae_kusd": 32.0999812420846,
+              "rmse_kusd": 42.05416693134122
+            },
+            "mse_gap_contribution_kusd_squared": 78.82102493772358
+          },
+          {
+            "seed": 4,
+            "mlp": {
+              "mean_residual_kusd": 3.898946979520783,
+              "mae_kusd": 37.887687810506,
+              "rmse_kusd": 49.08877699190149
+            },
+            "hgb": {
+              "mean_residual_kusd": -0.7205355220877266,
+              "mae_kusd": 32.67602762546268,
+              "rmse_kusd": 42.50815131652225
+            },
+            "mse_gap_contribution_kusd_squared": 139.39916354005038
+          }
+        ],
+        "mean_sd": {
+          "mlp": {
+            "mean_residual_kusd": [
+              1.2042670228273997,
+              2.603638648796598
+            ],
+            "mae_kusd": [
+              37.32318735146259,
+              1.8713425821498373
+            ],
+            "rmse_kusd": [
+              47.93258112302089,
+              2.1484409179630877
+            ]
+          },
+          "hgb": {
+            "mean_residual_kusd": [
+              -1.0336252274598838,
+              0.2720575337805795
+            ],
+            "mae_kusd": [
+              32.29033741865883,
+              0.29664690799021476
+            ],
+            "rmse_kusd": [
+              42.15729581404763,
+              0.3749824801356392
+            ]
+          }
+        },
+        "mean_mse_gap_contribution_kusd_squared": 121.15452928125191
+      },
+      {
+        "label": "300\u2013<400",
+        "n": 326,
+        "per_seed": [
+          {
+            "seed": 0,
+            "mlp": {
+              "mean_residual_kusd": -23.293229323511653,
+              "mae_kusd": 53.893788461569436,
+              "rmse_kusd": 70.81008008971504
+            },
+            "hgb": {
+              "mean_residual_kusd": -15.403515511039723,
+              "mae_kusd": 49.525391095282465,
+              "rmse_kusd": 63.85486677601843
+            },
+            "mse_gap_contribution_kusd_squared": 98.62378508177885
+          },
+          {
+            "seed": 1,
+            "mlp": {
+              "mean_residual_kusd": -15.698922831572027,
+              "mae_kusd": 56.52361158001832,
+              "rmse_kusd": 76.41397414460711
+            },
+            "hgb": {
+              "mean_residual_kusd": -16.69399386301634,
+              "mae_kusd": 48.90833542501946,
+              "rmse_kusd": 63.749404930372286
+            },
+            "mse_gap_contribution_kusd_squared": 186.91391275333714
+          },
+          {
+            "seed": 2,
+            "mlp": {
+              "mean_residual_kusd": -20.064435238872832,
+              "mae_kusd": 55.38028218425631,
+              "rmse_kusd": 73.07665273613456
+            },
+            "hgb": {
+              "mean_residual_kusd": -16.20047483968756,
+              "mae_kusd": 48.52773492724026,
+              "rmse_kusd": 62.49902650108937
+            },
+            "mse_gap_contribution_kusd_squared": 151.00337495477936
+          },
+          {
+            "seed": 3,
+            "mlp": {
+              "mean_residual_kusd": -15.634255986777072,
+              "mae_kusd": 56.467945503927126,
+              "rmse_kusd": 73.13928826625154
+            },
+            "hgb": {
+              "mean_residual_kusd": -16.030173382395922,
+              "mae_kusd": 48.43551554314419,
+              "rmse_kusd": 62.70215472964773
+            },
+            "mse_gap_contribution_kusd_squared": 149.28981311212166
+          },
+          {
+            "seed": 4,
+            "mlp": {
+              "mean_residual_kusd": -17.59325071999506,
+              "mae_kusd": 53.90853382219176,
+              "rmse_kusd": 71.87392211218142
+            },
+            "hgb": {
+              "mean_residual_kusd": -16.70283309829099,
+              "mae_kusd": 48.41482985005587,
+              "rmse_kusd": 63.77370244552952
+            },
+            "mse_gap_contribution_kusd_squared": 115.69794293078043
+          }
+        ],
+        "mean_sd": {
+          "mlp": {
+            "mean_residual_kusd": [
+              -18.456818820145727,
+              3.2516879540683195
+            ],
+            "mae_kusd": [
+              55.234832310392584,
+              1.3000136637708057
+            ],
+            "rmse_kusd": [
+              73.06278346977793,
+              2.1050289858828406
+            ]
+          },
+          "hgb": {
+            "mean_residual_kusd": [
+              -16.206198138886105,
+              0.5384950843509041
+            ],
+            "mae_kusd": [
+              48.76236136814845,
+              0.47068532639473815
+            ],
+            "rmse_kusd": [
+              63.31583107653147,
+              0.6580198203305984
+            ]
+          }
+        },
+        "mean_mse_gap_contribution_kusd_squared": 140.3057657665595
+      },
+      {
+        "label": "400\u2013<500",
+        "n": 132,
+        "per_seed": [
+          {
+            "seed": 0,
+            "mlp": {
+              "mean_residual_kusd": -67.23841003691963,
+              "mae_kusd": 74.44559997004433,
+              "rmse_kusd": 96.10916928997908
+            },
+            "hgb": {
+              "mean_residual_kusd": -54.295155824601295,
+              "mae_kusd": 64.99362206644784,
+              "rmse_kusd": 85.77537498850332
+            },
+            "mse_gap_contribution_kusd_squared": 80.13617108180793
+          },
+          {
+            "seed": 1,
+            "mlp": {
+              "mean_residual_kusd": -59.232311937979915,
+              "mae_kusd": 76.21409010835212,
+              "rmse_kusd": 94.71296411700386
+            },
+            "hgb": {
+              "mean_residual_kusd": -54.595417657917416,
+              "mae_kusd": 65.7817261190409,
+              "rmse_kusd": 86.42270700340131
+            },
+            "mse_gap_contribution_kusd_squared": 64.02431839676049
+          },
+          {
+            "seed": 2,
+            "mlp": {
+              "mean_residual_kusd": -68.90481972203185,
+              "mae_kusd": 77.3103614072433,
+              "rmse_kusd": 99.1644888311594
+            },
+            "hgb": {
+              "mean_residual_kusd": -54.76939126794253,
+              "mae_kusd": 65.64496375128056,
+              "rmse_kusd": 86.86483977438051
+            },
+            "mse_gap_contribution_kusd_squared": 97.55445743131673
+          },
+          {
+            "seed": 3,
+            "mlp": {
+              "mean_residual_kusd": -54.35971960759605,
+              "mae_kusd": 71.79144422772005,
+              "rmse_kusd": 94.17570775000112
+            },
+            "hgb": {
+              "mean_residual_kusd": -55.08843297267488,
+              "mae_kusd": 65.39111834348824,
+              "rmse_kusd": 86.94798937058204
+            },
+            "mse_gap_contribution_kusd_squared": 55.81481325928121
+          },
+          {
+            "seed": 4,
+            "mlp": {
+              "mean_residual_kusd": -64.57684929273579,
+              "mae_kusd": 74.6960315421172,
+              "rmse_kusd": 95.10619715158234
+            },
+            "hgb": {
+              "mean_residual_kusd": -55.10223773829987,
+              "mae_kusd": 65.87217515070469,
+              "rmse_kusd": 87.83035382758236
+            },
+            "mse_gap_contribution_kusd_squared": 56.74881594856869
+          }
+        ],
+        "mean_sd": {
+          "mlp": {
+            "mean_residual_kusd": [
+              -62.86242211945265,
+              6.001515423389496
+            ],
+            "mae_kusd": [
+              74.8915054510954,
+              2.0885111711456785
+            ],
+            "rmse_kusd": [
+              95.85370542794517,
+              1.9813053838762928
+            ]
+          },
+          "hgb": {
+            "mean_residual_kusd": [
+              -54.770127092287204,
+              0.3419567764011852
+            ],
+            "mae_kusd": [
+              65.53672108619244,
+              0.35370541202912414
+            ],
+            "rmse_kusd": [
+              86.76825299288991,
+              0.7541387666280907
+            ]
+          }
+        },
+        "mean_mse_gap_contribution_kusd_squared": 70.85571522354701
+      },
+      {
+        "label": "\u2265500",
+        "n": 132,
+        "per_seed": [
+          {
+            "seed": 0,
+            "mlp": {
+              "mean_residual_kusd": -81.35894266308784,
+              "mae_kusd": 82.53192117074242,
+              "rmse_kusd": 112.4174861485743
+            },
+            "hgb": {
+              "mean_residual_kusd": -65.43233760190449,
+              "mae_kusd": 69.44727371427187,
+              "rmse_kusd": 100.86870505901857
+            },
+            "mse_gap_contribution_kusd_squared": 105.01996452906128
+          },
+          {
+            "seed": 1,
+            "mlp": {
+              "mean_residual_kusd": -64.81116365035767,
+              "mae_kusd": 82.42766845438558,
+              "rmse_kusd": 113.0398527726314
+            },
+            "hgb": {
+              "mean_residual_kusd": -63.48218070046024,
+              "mae_kusd": 68.69241515172509,
+              "rmse_kusd": 100.09767129208032
+            },
+            "mse_gap_contribution_kusd_squared": 117.60895226499629
+          },
+          {
+            "seed": 2,
+            "mlp": {
+              "mean_residual_kusd": -79.39682096652665,
+              "mae_kusd": 82.49046575164044,
+              "rmse_kusd": 113.69686369526246
+            },
+            "hgb": {
+              "mean_residual_kusd": -64.14192618993879,
+              "mae_kusd": 68.46742624177975,
+              "rmse_kusd": 100.63556326470376
+            },
+            "mse_gap_contribution_kusd_squared": 119.35683110807712
+          },
+          {
+            "seed": 3,
+            "mlp": {
+              "mean_residual_kusd": -57.38486361191818,
+              "mae_kusd": 72.68666373780354,
+              "rmse_kusd": 107.86931686524231
+            },
+            "hgb": {
+              "mean_residual_kusd": -62.426291402843276,
+              "mae_kusd": 66.39908372757532,
+              "rmse_kusd": 98.23394658490109
+            },
+            "mse_gap_contribution_kusd_squared": 84.66935601789662
+          },
+          {
+            "seed": 4,
+            "mlp": {
+              "mean_residual_kusd": -72.44286985726605,
+              "mae_kusd": 78.41916014204429,
+              "rmse_kusd": 109.80911261414084
+            },
+            "hgb": {
+              "mean_residual_kusd": -62.55706882644573,
+              "mae_kusd": 66.61872547137781,
+              "rmse_kusd": 97.85615312996154
+            },
+            "mse_gap_contribution_kusd_squared": 105.83085110393962
+          }
+        ],
+        "mean_sd": {
+          "mlp": {
+            "mean_residual_kusd": [
+              -71.07893214983127,
+              10.044135747706083
+            ],
+            "mae_kusd": [
+              79.71117585132325,
+              4.303297096283599
+            ],
+            "rmse_kusd": [
+              111.36652641917026,
+              2.449031527080784
+            ]
+          },
+          "hgb": {
+            "mean_residual_kusd": [
+              -63.607960944318506,
+              1.2379425360933962
+            ],
+            "mae_kusd": [
+              67.92498486134598,
+              1.3449203617187973
+            ],
+            "rmse_kusd": [
+              99.53840786613304,
+              1.3980179184491002
+            ]
+          }
+        },
+        "mean_mse_gap_contribution_kusd_squared": 106.49719100479419
+      }
+    ]
+  }
+}
