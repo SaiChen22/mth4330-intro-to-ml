@@ -4,8 +4,8 @@ MTH 4330 (Fall 2026) final project — **Leo Chen, Sai Kaung San, Priyanshu Rana
 
 The repository includes a from-scratch NumPy MLP, benchmark results for all three datasets,
 a layer-by-layer PyTorch gradient check, and four completed studies on initialisation, depth,
-optimisers, and hyperparameters. For study protocols and status, see the
-[experiment index](experiments/README.md).
+optimisers, and hyperparameters. See the [experiment figures](#experiment-figures) and the
+[study protocols](experiments/README.md).
 
 ## Project
 
@@ -83,6 +83,26 @@ The PyTorch autograd comparison lives in [`src/reference/`](src/reference/).
 
 The E2–E5 measurement files contain the run settings and per-seed results. See the
 [experiment index](experiments/README.md) for controls and findings.
+
+## Experiment figures
+
+### E2 · Initialisation and gradient flow
+
+![Per-layer activation second moments and weight and bias gradient RMS for He and Xavier before training](results/e2/gradient_flow.png)
+
+![Fashion-MNIST validation loss and paired He–Xavier differences over 1,000 updates](results/e2/validation_loss.png)
+
+### E3 · Depth separation
+
+![Composed tent map fits and validation RMSE for deep and shallow ReLU networks with matched parameter counts](results/e3/depth_separation.png)
+
+### E4 · Optimiser comparison
+
+![Fashion-MNIST validation loss for SGD, momentum, and Adam at three shared learning rates](results/e4/optimizer_comparison.png)
+
+### E5 · Hyperparameter sensitivity
+
+![Fashion-MNIST validation loss and accuracy across Adam learning rates and hidden-layer widths](results/e5/hyperparameter_sensitivity.png)
 
 ## Correctness checks
 
