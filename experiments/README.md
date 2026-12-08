@@ -10,7 +10,7 @@ Owners, commands and settings are filled in once decided (see `docs/open-questio
 | 3 | [Depth separation with composed tent maps](#e3-depth-separation) | exact representation and learned fits at matched parameter counts | approval §2 | Sai Kaung San | complete |
 | 4 | [Optimisation with SGD, momentum, and Adam](#e4-optimizer-comparison) | validation curves at three common learning rates | approval §2 | Sai Kaung San | complete |
 | 5 | [Hyperparameter sensitivity](#e5-hyperparameter-sensitivity) | validation cross-entropy and accuracy across a width and learning-rate grid | guidelines (final report §6, failure analysis) | Sai Kaung San | complete |
-| 6 | Failure analysis | error patterns across datasets and baselines (e.g. Fashion-MNIST confusion matrix) | guidelines (failure analysis) | | not started |
+| 6 | [Failure analysis](#e6-failure-analysis) | changed Fashion-MNIST errors, Adult false positives and negatives, and Housing residuals by observed price | guidelines (failure analysis) | | complete |
 
 Correctness checks (gradient check, PyTorch agreement, XOR, tiny-sample overfit) live in `tests/`.
 
@@ -110,3 +110,68 @@ Reproduce E3–E5 from the repository root with the Fashion-MNIST training files
 ```bash
 python scripts/reproduce_results.py e3 e4 e5
 ```
+
+## E6 Failure analysis
+
+E6 uses the fixed validation splits (split seed 4330) and the selected benchmark configurations
+for all three datasets. It refits on the training data with seeds 0–4 and uses the validation data
+for the MLP's existing early stopping and for analysis. The results describe these validation
+splits and training runs.
+
+On Fashion-MNIST, the two classes are selected from the seed-0 Logistic Regression validation
+confusion matrix by maximising the sum of the two off-diagonal counts for a class pair. Counts
+cover all examples whose true label is one of the selected classes, including misclassifications
+to other labels. A corrected error is a wrong Logistic Regression prediction that the MLP gets
+right. An introduced error is a right Logistic Regression prediction that the MLP gets wrong.
+The gallery shows the first three matching validation rows in each class and transition group
+for seed 0. The saved data include all five seeds' confusion matrices, transition counts and
+paired predictions.
+
+The selected pair was **T-shirt/top and Shirt**. Logistic Regression confused them 135 times
+across both directions (52 and 83), compared with 104 times for the seed-0 MLP (48 and 56).
+
+| True class | Validation images | Logistic Regression errors | MLP corrected | MLP introduced | MLP errors |
+|---|---:|---:|---:|---:|---:|
+| T-shirt/top | 600 | 104 | 51 | 27 | 80 |
+| Shirt | 600 | 234 | 96 | 33 | 171 |
+
+On Adult Census Income, Logistic Regression and the MLP use their default binary decision
+threshold of 0.5. For the positive class (income above \$50k), an error is a false negative.
+For the negative class, an error is a false positive. The left two panels show seed-0 confusion
+matrices and percentages within each observed income class. The right panel compares the
+mean and sample standard deviation of each error rate across the five seeds.
+
+| Adult validation error (seed 0) | Class support | Logistic Regression errors | MLP corrected | MLP introduced | MLP errors |
+|---|---:|---:|---:|---:|---:|
+| False positive (observed income ≤\$50k) | 5,573 | 409 | 80 | 94 | 423 |
+| False negative (observed income >\$50k) | 1,753 | 693 | 121 | 74 | 646 |
+
+Across all five seeds, mean false-positive rates were 7.34% for Logistic Regression and 6.73%
+for the MLP. Mean false-negative rates were 39.53% and 40.33%, respectively. The MLP reduced
+false negatives at seed 0, while its five-seed mean was slightly higher than the baseline and
+its false-negative rate varied by 4.54 percentage points (sample SD).
+
+For California Housing, the residual is predicted minus observed median house value. The six
+bands use $100,000 intervals up through $500,000, with a top band for values at or above
+$500,000. The upper panel uses seed-0 residuals and the lower panel uses the per-seed RMSE mean
+and sample standard deviation. Each band's contribution to the overall MSE gap is its paired
+sum of squared errors (MLP minus boosting) divided by the number of validation rows.
+
+Across five seeds, mean validation RMSE was $52.91k for the MLP and $46.35k for Histogram
+Gradient Boosting. The largest within-band RMSE gap was $11.83k in the $500k-and-up band
+(132 rows). The $100k–under-$200k band contributed the most to the overall MSE gap (25.7%),
+with 1,259 of the 3,096 validation rows. Both models overpredicted the lower observed bands and
+underpredicted the higher bands on average.
+
+```bash
+python scripts/reproduce_results.py e6
+```
+
+- [Fashion-MNIST validation confusion matrices](../results/e6/fashion_validation_confusion.png)
+- [Fashion-MNIST example gallery](../results/e6/fashion_changed_errors.png)
+- [Adult Census Income confusion matrices and error rates](../results/e6/adult_validation_errors.png)
+- [California Housing price-band residuals](../results/e6/housing_residuals_by_price_band.png)
+- [Counts, residual summaries and settings](../results/e6/measurements.json)
+- [Fashion-MNIST paired predictions](../results/e6/fashion_validation_predictions.npz)
+- [Adult Census Income paired predictions](../results/e6/adult_validation_predictions.npz)
+- [California Housing paired residuals](../results/e6/housing_validation_residuals.npz)
