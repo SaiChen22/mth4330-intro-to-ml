@@ -5,7 +5,7 @@ Owners, commands and settings are filled in once decided (see `docs/open-questio
 
 | # | Experiment | What is measured | Source | Owner | Status |
 |---|---|---|---|---|---|
-| 1 | Three-dataset comparison: our MLP vs. every baseline | dataset metrics, training time, parameter count; mean ± s.d. over 5 seeds | approval §4–5 | | [results available](../results/) |
+| 1 | Three-dataset comparison: our MLP vs. every baseline | dataset metrics, training time, parameter count; mean ± s.d. over 5 seeds | approval §4–5 | | [Original benchmark](../results/) · [Expanded MLP rerun](#e1-expanded-mlp-grid) |
 | 2 | [Initialisation and gradient flow: Xavier vs. He scaling](#e2-initialisation-and-gradient-flow) | activation second moments, gradient RMS, validation loss | approval §2 | Sai Kaung San | complete |
 | 3 | [Depth separation with composed tent maps](#e3-depth-separation) | exact representation and learned fits at matched parameter counts | approval §2 | Sai Kaung San | complete |
 | 4 | [Optimisation with SGD, momentum, and Adam](#e4-optimizer-comparison) | validation curves at three common learning rates | approval §2 | Sai Kaung San | complete |
@@ -13,6 +13,34 @@ Owners, commands and settings are filled in once decided (see `docs/open-questio
 | 6 | [Failure analysis](#e6-failure-analysis) | changed Fashion-MNIST errors, Adult false positives and negatives, and Housing residuals by observed price | guidelines (failure analysis) | | complete |
 
 Correctness checks (gradient check, PyTorch agreement, XOR, tiny-sample overfit) live in `tests/`.
+
+## E1 Expanded MLP grid
+
+From the repository root, with the three datasets in `data/`, run
+
+```bash
+python scripts/reproduce_results.py e1
+```
+
+The rerun uses the original E1 splits (seed 4330), data preprocessing, ReLU, He initialization,
+Adam, batch size 128, and early stopping (50 epochs maximum, patience 5). L2 and dropout are both
+0. Each dataset uses 12 configurations combining 1, 2, or 3 hidden layers, a shared layer width
+of 64 or 128, and a learning rate of 0.001 or 0.01.
+
+The validation score is averaged over tuning seeds 0–2 for each configuration. Selection uses
+accuracy on Fashion-MNIST, ROC-AUC on Adult, and RMSE on California Housing. Each selected model
+is refit using seeds 0–4 for the test-set mean and sample standard deviation. The expanded tuning
+budget applies to the MLP, and comparisons use the original saved baseline scores.
+
+Test results are reported as mean ± sample standard deviation over five training seeds.
+
+| Dataset and primary metric | Selected depth / width / learning rate | Original MLP | Expanded-grid MLP | Original histogram gradient boosting |
+|---|---|---:|---:|---:|
+| Fashion-MNIST accuracy | 1 / 128 / 0.001 | 88.59% ± 0.41 pp | 88.48% ± 0.35 pp | 89.24% ± 0.08 pp |
+| Adult ROC-AUC | 3 / 64 / 0.01 | 0.9101 ± 0.0008 | 0.9099 ± 0.0007 | 0.9258 ± 0.0004 |
+| California Housing RMSE (USD) | 3 / 64 / 0.01 | $54,479 ± $1,876 | $53,896 ± $392 | $48,013 ± $200 |
+
+- [Validation grid and per-seed test measurements](../results/e1/measurements.json)
 
 ## E2 Initialisation and gradient flow
 
