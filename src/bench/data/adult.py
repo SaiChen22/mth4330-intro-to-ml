@@ -16,6 +16,8 @@ Loader: ``load_adult(split_seed=4330)``; y is 1 for income > $50K, else 0.
 import pandas as pd
 from sklearn.compose import ColumnTransformer
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
+from sklearn.impute import SimpleImputer
+from sklearn.pipeline import Pipeline
 
 from . import data_path
 from ..splits import stratified_70_15_15
@@ -41,12 +43,24 @@ def load_adult(split_seed=4330):
     y = (df.pop("income").str.rstrip(".") == ">50K").astype(int).to_numpy()
     df[_CATEGORICAL] = df[_CATEGORICAL].replace("?", "Unknown")
     train, val, test = stratified_70_15_15(y, split_seed)
+
     prep = ColumnTransformer(
         [
-            ("num", StandardScaler(), _NUMERIC),
-            ("cat", OneHotEncoder(handle_unknown="ignore", sparse_output=False), _CATEGORICAL),
+            ("num", Pipeline([
+                ("imputer", SimpleImputer(strategy="mean")),
+                ("scaler", StandardScaler()),
+            ]), _NUMERIC),
+
+            ("cat", Pipeline([
+                ("imputer", SimpleImputer(strategy="most_frequent")),
+                ("encoder", OneHotEncoder(
+                    handle_unknown="ignore",
+                    sparse_output=False
+                )),
+            ]), _CATEGORICAL),
         ]
     ).fit(df.iloc[train])
+    
     return (
         prep.transform(df.iloc[train]), y[train],
         prep.transform(df.iloc[val]), y[val],
