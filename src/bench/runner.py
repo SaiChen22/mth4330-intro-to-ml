@@ -5,8 +5,8 @@ Protocol (approval):
 - results reported as mean +/- s.d. over 5 random seeds (training seeds 0-4, docs/open-questions.md #6)
 
 Only the MLP receives the validation set (for early stopping); baselines are fit on the training
-split alone (pass ``use_validation=True`` for the MLP). ``tune`` is the tuning step of
-docs/open-questions.md #9: every configuration is fit with seed 0 and scored on the validation set.
+split alone (pass ``use_validation=True`` for the MLP). By default, ``tune`` fits every
+configuration with seed 0 and scores it on the validation set (docs/open-questions.md #9).
 """
 
 import time
@@ -42,8 +42,8 @@ def _val_score(model, X, y, metric):
     return float(roc_auc_score(y, model.predict_proba(X)[:, 1]))  # roc_auc
 
 
-def tune(make_model, configs, data, metric, use_validation=False):
-    """Fit ``make_model(config, seed=0)`` for every config and score it on the validation set.
+def tune(make_model, configs, data, metric, use_validation=False, *, seed=0):
+    """Fit ``make_model(config, seed)`` for every config and score it on the validation set.
 
     ``metric`` is "accuracy" or "roc_auc" (higher is better), or "rmse" (lower is better); the
     test set is never touched. Returns ``(best_config, scores)`` with one validation score per config.
@@ -51,7 +51,7 @@ def tune(make_model, configs, data, metric, use_validation=False):
     X_train, y_train, X_val, y_val = data[:4]
     scores = []
     for config in configs:
-        model = make_model(config, 0)
+        model = make_model(config, seed)
         if use_validation:
             model.fit(X_train, y_train, X_val, y_val)
         else:
